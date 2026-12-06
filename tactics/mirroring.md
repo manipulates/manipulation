@@ -11,7 +11,7 @@ related: [flattery, love-bombing]
 
 Copying someone's style, interests, and views so they feel an instant connection.
 
-Category: [Self-worth and rapport](../README.md#self-worth)
+Filed under [Self-worth and rapport](../README.md#self-worth)
 
 ## What it is
 

@@ -11,11 +11,11 @@ related: [foot-in-the-door, false-urgency]
 
 Making an outrageous request first so the real one looks reasonable.
 
-Category: [Influence and compliance](../README.md#influence-and-compliance)
+Filed under [Influence and compliance](../README.md#influence-and-compliance)
 
 ## What it is
 
-A large request gets refused, then a smaller one follows. The smaller one feels like a concession, which triggers reciprocity: we feel we ought to meet them halfway.
+A large request gets refused, then a smaller one follows. The smaller one feels like a concession, which triggers reciprocity, the feeling that we ought to meet them halfway.
 
 ## What it looks like
 

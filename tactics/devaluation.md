@@ -11,7 +11,7 @@ related: [love-bombing, negging, love-withdrawal]
 
 Making someone feel uniquely special, then treating them as replaceable.
 
-Category: [Attachment and affection](../README.md#attachment-and-affection)
+Filed under [Attachment and affection](../README.md#attachment-and-affection)
 
 ## What it is
 
@@ -23,7 +23,7 @@ A partner who called you perfect now criticizes everything and hints that others
 
 ## In social engineering
 
-In romance and investment scams this is the discard: the contact vanishes right after the final payment or once the victim stops being useful. In coercion cases, a compromised insider is treated as disposable once they have served their purpose. Fraud victims often feel shame at this stage, and that shame is part of why they don't report. Reporting early helps both you and other targets.
+In romance and investment scams this is the discard, when the contact vanishes right after the final payment or once the victim stops being useful. In coercion cases, a compromised insider is treated as disposable once they have served their purpose. Fraud victims often feel shame at this stage, and that shame is part of why they don't report. Reporting early helps both you and other targets.
 
 ## Signs
 

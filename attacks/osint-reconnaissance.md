@@ -32,7 +32,7 @@ A job posting lists the exact EDR product and VPN a company uses. A staff page g
 
 ## Defenses
 
-- Limit what you publish: org charts, tech stack in job ads, out-of-office detail
+- Limit what you publish, such as org charts, tech stack in job ads, and out-of-office detail
 - Assume your public profile is known and treat shared context as zero proof of identity
 - Run an OSINT exercise on your own organization to see what an attacker sees
 - Brief executives and finance staff, who get profiled most

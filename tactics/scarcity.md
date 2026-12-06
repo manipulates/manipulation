@@ -11,7 +11,7 @@ related: [playing-hard-to-get, false-urgency]
 
 Making something feel rare so people want it more.
 
-Category: [Influence and compliance](../README.md#influence-and-compliance)
+Filed under [Influence and compliance](../README.md#influence-and-compliance)
 
 ## What it is
 

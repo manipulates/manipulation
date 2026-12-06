@@ -34,7 +34,7 @@ A "scan to review your document" email with a QR code that leads to a credential
 - Preview the URL before opening it
 - Don't scan codes from unsolicited messages
 - Check physical codes for tampering
-- Treat the landing page like any other login prompt: navigate to the site yourself
+- Treat the landing page like any other login prompt and navigate to the site yourself
 
 ## Reference
 

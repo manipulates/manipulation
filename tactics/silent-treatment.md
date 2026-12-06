@@ -11,11 +11,11 @@ related: [love-withdrawal, false-urgency]
 
 Going silent as punishment until the other person gives in.
 
-Category: [Emotional pressure](../README.md#emotional-pressure)
+Filed under [Emotional pressure](../README.md#emotional-pressure)
 
 ## What it is
 
-Taking a break to cool off is healthy: you say you need time and roughly when you'll be back. The silent treatment is different. It's open-ended and aimed at the other person, and it works by making them anxious enough to apologize or concede, usually on the silent person's terms.
+Taking a break to cool off is healthy when you say you need time and roughly when you'll be back. The silent treatment is different. It's open-ended and aimed at the other person, and it works by making them anxious enough to apologize or concede, usually on the silent person's terms.
 
 ## What it looks like
 
@@ -33,7 +33,7 @@ Pure silence is rare in attacks, but unavailability is common. Business email co
 
 ## What to do
 
-- Name the difference: "I'm fine with space. Tell me when you'd like to talk."
+- Name the difference by saying "I'm fine with space. Tell me when you'd like to talk."
 - Don't chase or over-explain
 - If it repeats, treat the pattern as information about the relationship
 - At work, call a known number when an executive suddenly can only be reached by email

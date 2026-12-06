@@ -12,7 +12,7 @@ Offering something in exchange for access or information.
 
 ## What it is
 
-The attacker offers help, a prize, or a service, and asks for something small back: credentials, a login, a few minutes of remote access. Reciprocity makes the target feel they should return the favor.
+The attacker offers help, a prize, or a service, and asks for something small back, such as credentials, a login, or a few minutes of remote access. Reciprocity makes the target feel they should return the favor.
 
 ## Example
 

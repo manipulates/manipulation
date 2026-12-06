@@ -11,7 +11,7 @@ related: [love-bombing, mirroring, negging]
 
 Telling people what they want to hear so their guard drops.
 
-Category: [Self-worth and rapport](../README.md#self-worth)
+Filed under [Self-worth and rapport](../README.md#self-worth)
 
 ## What it is
 
@@ -23,7 +23,7 @@ Strategic praise creates good feeling toward the flatterer and reduces critical 
 
 ## In social engineering
 
-Spear phishing lures flatter constantly: an invitation to speak at a conference, "we loved your paper", a recruiter who says you're exactly who they've been looking for. The Operation Dream Job lures worked this way. Help desk callers say "you're so fast, thank you." Notice what follows a compliment, especially when it precedes a request.
+Spear phishing lures flatter constantly, with an invitation to speak at a conference, "we loved your paper", or a recruiter who says you're exactly who they've been looking for. The Operation Dream Job lures worked this way. Help desk callers say "you're so fast, thank you." Notice what follows a compliment, especially when it precedes a request.
 
 ## Signs
 

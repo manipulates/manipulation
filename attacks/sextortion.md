@@ -33,7 +33,7 @@ A teen is contacted by an attractive stranger who sends a photo first. After the
 
 ## Defenses
 
-- Don't pay: it rarely ends it
+- Don't pay. It rarely ends it
 - Stop contact, keep evidence, and report to IC3 or NCMEC (Take It Down helps remove images of minors)
 - Tell a trusted adult. The shame is the weapon
 - Platforms and police can act. You are the victim

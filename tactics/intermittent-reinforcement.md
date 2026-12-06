@@ -11,7 +11,7 @@ related: [breadcrumbing, love-bombing, love-withdrawal]
 
 Being wonderful sometimes and awful other times, so the good moments hit harder.
 
-Category: [Attachment and affection](../README.md#attachment-and-affection)
+Filed under [Attachment and affection](../README.md#attachment-and-affection)
 
 ## What it is
 
@@ -36,7 +36,7 @@ Pig butchering schemes often pay small, real-looking returns early so the victim
 - Track patterns over weeks, not moments
 - Ask whether you'd accept the bad version permanently
 - Lean on stable relationships outside this one
-- Seek support: these bonds are often stronger than they should be
+- Get support, because bonds like this are hard to break alone
 
 ## Related
 

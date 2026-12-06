@@ -11,7 +11,7 @@ related: [emotional-blackmail, playing-the-victim]
 
 Making a refusal feel like a moral failure.
 
-Category: [Emotional pressure](../README.md#emotional-pressure)
+Filed under [Emotional pressure](../README.md#emotional-pressure)
 
 ## What it is
 
@@ -33,7 +33,7 @@ Attackers lean on helpfulness. A caller tells a help desk employee, "My manager 
 
 ## What to do
 
-- Separate empathy from obligation: "I can see this is hard, and I can't do it."
+- Separate empathy from obligation by saying "I can see this is hard, and I can't do it."
 - Skip the long justification, since every reason becomes something to argue with
 - Offer an alternative only if you really want to
 - For security teams, script a depersonalized refusal and back staff when they use it

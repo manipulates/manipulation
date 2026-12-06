@@ -11,7 +11,7 @@ related: [comparison, social-proof]
 
 Pulling a third person into a two-person problem.
 
-Category: [Emotional pressure](../README.md#emotional-pressure)
+Filed under [Emotional pressure](../README.md#emotional-pressure)
 
 ## What it is
 
@@ -23,7 +23,7 @@ The manipulator brings in an ex, a coworker, a relative, or "everyone" as a riva
 
 ## In social engineering
 
-Name-dropping and borrowed authority: "Dana in finance said you'd handle this." "The CEO asked me to reach out." The third party is absent and can't contradict the story. In business email compromise, attackers often keep finance and the impersonated executive in separate threads so nobody compares notes. Contact the named person directly, using details you already had.
+Attackers name-drop and borrow authority with lines like "Dana in finance said you'd handle this" or "The CEO asked me to reach out." The third party is absent and can't contradict the story. In business email compromise, attackers often keep finance and the impersonated executive in separate threads so nobody compares notes. Contact the named person directly, using details you already had.
 
 ## Signs
 
@@ -34,7 +34,7 @@ Name-dropping and borrowed authority: "Dana in finance said you'd handle this." 
 ## What to do
 
 - Go to the person involved and check the story
-- Decline to compare: "I'm not going to compete with anyone."
+- Decline to compare by saying "I'm not going to compete with anyone."
 - Ask the speaker to speak for themselves
 - At work, confirm any "X told me to" request with X
 

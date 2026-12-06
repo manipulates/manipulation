@@ -12,7 +12,7 @@ Inventing a believable scenario and identity to get information or access.
 
 ## What it is
 
-A pretext is a story with a role in it: new hire, auditor, vendor, IT, a customer in trouble. The attacker builds the story from recon, then uses it to justify why the target should help. The best pretexts are boring and plausible, and often involve nothing more than an ordinary request made confidently.
+A pretext is a story with a role in it, such as a new hire, auditor, vendor, IT worker, or customer in trouble. The attacker builds the story from recon, then uses it to justify why the target should help. The best pretexts are boring and plausible, and often involve nothing more than an ordinary request made confidently.
 
 ## Example
 

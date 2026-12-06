@@ -11,7 +11,7 @@ related: [triangulation, negging, moving-the-goalposts]
 
 Making someone feel inadequate by measuring them against people who supposedly do it better.
 
-Category: [Self-worth and rapport](../README.md#self-worth)
+Filed under [Self-worth and rapport](../README.md#self-worth)
 
 ## What it is
 
@@ -23,7 +23,7 @@ Unflattering comparisons to an ex, a sibling, or a coworker create insecurity an
 
 ## In social engineering
 
-Compliance pressure by comparison: "Everyone else on your team already did this." "Your competitor signed last week." A caution for defenders: phishing simulations that publicly shame employees who click tend to backfire, since people stop reporting for fear of being singled out. Reward reporting, and don't rank people by failure.
+Compliance pressure by comparison sounds like "Everyone else on your team already did this" or "Your competitor signed last week." Defenders should know that phishing simulations that publicly shame employees who click tend to backfire, since people stop reporting for fear of being singled out. Reward reporting, and don't rank people by failure.
 
 ## Signs
 
@@ -33,7 +33,7 @@ Compliance pressure by comparison: "Everyone else on your team already did this.
 
 ## What to do
 
-- Decline to compete: "I'm not them, and I'm not trying to be."
+- Decline to compete by saying "I'm not them, and I'm not trying to be."
 - Ask what specifically they want to change
 - Judge your progress by your own measures
 

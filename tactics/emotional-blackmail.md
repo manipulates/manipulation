@@ -11,7 +11,7 @@ related: [guilt-tripping, fear-manipulation]
 
 Making someone feel your wellbeing depends on their next decision.
 
-Category: [Emotional pressure](../README.md#emotional-pressure)
+Filed under [Emotional pressure](../README.md#emotional-pressure)
 
 ## What it is
 
@@ -23,7 +23,7 @@ Susan Forward's work describes a cycle of fear, obligation, and guilt (FOG). The
 
 ## In social engineering
 
-Sextortion is emotional blackmail at its sharpest: threats to share intimate images unless the victim pays or sends more. Distress-call scams (a relative "in jail", a voice-cloned child) do the same with fear for someone you love. If this is happening to you, don't pay and don't keep negotiating. Stop contact, keep the messages, and report it to the IC3 or your local equivalent. For minors, NCMEC's CyberTipline and the Take It Down tool can help get images removed.
+Sextortion is emotional blackmail at its sharpest. The attacker threatens to share intimate images unless the victim pays or sends more. Distress-call scams (a relative "in jail", a voice-cloned child) do the same with fear for someone you love. If this is happening to you, don't pay and don't keep negotiating. Stop contact, keep the messages, and report it to the IC3 or your local equivalent. For minors, NCMEC's CyberTipline and the Take It Down tool can help get images removed.
 
 ## Signs
 
@@ -33,7 +33,7 @@ Sextortion is emotional blackmail at its sharpest: threats to share intimate ima
 
 ## What to do
 
-- Pause: "I need time before I answer."
+- Ask for time before you answer
 - If self-harm is mentioned, take it seriously and bring in emergency or crisis services instead of negotiating
 - Get an outside opinion
 - For sextortion, stop paying, preserve evidence, and report

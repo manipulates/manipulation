@@ -11,7 +11,7 @@ related: [door-in-the-face, boundary-testing]
 
 Starting with a tiny favor, then scaling it up to something you'd never have agreed to first.
 
-Category: [Influence and compliance](../README.md#influence-and-compliance)
+Filed under [Influence and compliance](../README.md#influence-and-compliance)
 
 ## What it is
 
@@ -23,7 +23,7 @@ Saying yes to a small request shifts how we see ourselves ("I'm helpful") and ma
 
 ## In social engineering
 
-A pretexter asks something trivial first: confirm a name, forward an email, which VPN client you use. Then the real ask arrives, such as helping to "install an update". Because you've already helped twice, refusing feels inconsistent. Evaluate each request on its own merits and track the sequence of requests from the same contact.
+A pretexter asks something trivial first, like confirming a name, forwarding an email, or naming your VPN client. Then the real ask arrives, such as helping to "install an update". Because you've already helped twice, refusing feels inconsistent. Evaluate each request on its own merits and track the sequence of requests from the same contact.
 
 ## Signs
 
@@ -33,7 +33,7 @@ A pretexter asks something trivial first: confirm a name, forward an email, whic
 
 ## What to do
 
-- Ask: "If this had been the first request, would I agree?"
+- Ask yourself whether you would agree if this had been the first request
 - It's fine to stop at any step
 - Notice a pattern of escalating asks
 

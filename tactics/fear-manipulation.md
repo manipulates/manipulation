@@ -11,7 +11,7 @@ related: [false-urgency, intimidation, emotional-blackmail]
 
 Convincing someone that something terrible will happen unless they comply.
 
-Category: [Emotional pressure](../README.md#emotional-pressure)
+Filed under [Emotional pressure](../README.md#emotional-pressure)
 
 ## What it is
 

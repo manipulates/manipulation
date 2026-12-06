@@ -2,13 +2,13 @@
 title: "Vishing"
 slug: vishing
 type: attack
-summary: "Voice phishing: social engineering over the phone."
+summary: "Social engineering over the phone, also called voice phishing."
 tactics: [authority-bias, fear-manipulation, intimidation, guilt-tripping, playing-the-victim]
 ---
 
 # Vishing
 
-Voice phishing: social engineering over the phone.
+Social engineering over the phone, also called voice phishing.
 
 ## What it is
 

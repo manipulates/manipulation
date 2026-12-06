@@ -11,7 +11,7 @@ related: [love-bombing, breadcrumbing]
 
 Promising a great future together while doing nothing to bring it about.
 
-Category: [Attachment and affection](../README.md#attachment-and-affection)
+Filed under [Attachment and affection](../README.md#attachment-and-affection)
 
 ## What it is
 
@@ -23,7 +23,7 @@ Big, detailed plans (a trip, a house, marriage, a business) create hope and inve
 
 ## In social engineering
 
-Most advance-fee and investment fraud is future faking: the big payout is always one more fee, tax, or deposit away. Fake job offers promise a salary and a start date. Fake investment dashboards show gains that can't be withdrawn. A payout that requires you to pay first is a scam signature.
+Most advance-fee and investment fraud is future faking. The big payout is always one more fee, tax, or deposit away. Fake job offers promise a salary and a start date. Fake investment dashboards show gains that can't be withdrawn. A payout that requires you to pay first is a scam signature.
 
 ## Signs
 

@@ -11,7 +11,7 @@ related: [comparison, devaluation]
 
 Letting someone meet the goal, then changing the rules.
 
-Category: [Reality distortion](../README.md#reality-distortion)
+Filed under [Reality distortion](../README.md#reality-distortion)
 
 ## What it is
 
@@ -19,7 +19,7 @@ When the target meets a stated requirement, the manipulator raises the bar or re
 
 ## What it looks like
 
-"I'll respect you once you get the promotion." Then: "Well, it needs to be director level."
+"I'll respect you once you get the promotion." Later it becomes "Well, it needs to be director level."
 
 ## In social engineering
 

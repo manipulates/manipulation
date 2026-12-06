@@ -11,7 +11,7 @@ related: [selective-memory, projection, information-overload]
 
 Denying or rewriting what happened until the other person stops trusting their own memory.
 
-Category: [Reality distortion](../README.md#reality-distortion)
+Filed under [Reality distortion](../README.md#reality-distortion)
 
 ## What it is
 
@@ -23,7 +23,7 @@ Gaslighting is repeated denial, contradiction, or rewriting of events so the tar
 
 ## In social engineering
 
-Attackers use a mild version to skip verification: "Security signed off on this last week, didn't you get the email?" The target can't remember any such email, assumes they missed it, and goes along. After an incident, a compromised user may be told the odd login was theirs. The fix is to make approvals checkable in a ticket or log, so that nobody's memory is the test. Technology-facilitated abuse (stalkerware, a remotely controlled smart home) is gaslighting with tooling: lights change and the thermostat moves, and the victim is told it's in their head.
+Attackers use a mild version to skip verification, such as "Security signed off on this last week, didn't you get the email?" The target can't remember any such email, assumes they missed it, and goes along. After an incident, a compromised user may be told the odd login was theirs. The fix is to make approvals checkable in a ticket or log, so that nobody's memory is the test. Technology-facilitated abuse (stalkerware, a remotely controlled smart home) is gaslighting with tooling. Lights change, the thermostat moves, and the victim is told it's in their head.
 
 ## Signs
 
@@ -33,7 +33,7 @@ Attackers use a mild version to skip verification: "Security signed off on this 
 
 ## What to do
 
-- Write things down when they happen: date, who, what was said
+- Write things down when they happen, including the date, who was there, and what was said
 - Compare notes with someone outside the situation
 - State your version once, calmly, without trying to win the argument
 - At work, confirm approvals and instructions in writing or in the ticketing system

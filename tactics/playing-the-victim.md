@@ -11,11 +11,11 @@ related: [projection, guilt-tripping]
 
 Starting the fight, hurting someone, then becoming the one who needs an apology.
 
-Category: [Reality distortion](../README.md#reality-distortion)
+Filed under [Reality distortion](../README.md#reality-distortion)
 
 ## What it is
 
-Psychologist Jennifer Freyd called one version of this DARVO: Deny, Attack, and Reverse Victim and Offender. The manipulator denies the behavior, attacks the person raising it, and recasts themselves as the injured party.
+Psychologist Jennifer Freyd called one version of this DARVO, short for Deny, Attack, and Reverse Victim and Offender. The manipulator denies the behavior, attacks the person raising it, and recasts themselves as the injured party.
 
 ## What it looks like
 
@@ -33,7 +33,7 @@ Attackers pose as the person in need. A stranded traveler who lost their phone, 
 
 ## What to do
 
-- Stay on the original topic: "I hear you're upset. I'd like to go back to what I raised."
+- Stay on the original topic with "I hear you're upset. I'd like to go back to what I raised."
 - Acknowledge real feelings without accepting false blame
 - Note the pattern across conflicts
 - Be kind and follow the verification process anyway

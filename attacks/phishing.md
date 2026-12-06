@@ -12,7 +12,7 @@ Mass messages that imitate a trusted sender to steal credentials or deliver malw
 
 ## What it is
 
-Phishing casts a wide net: the same lure sent to many people. The message impersonates a bank, a delivery service, a SaaS vendor, or an internal team, and pushes the reader to click a link, open an attachment, or enter credentials on a fake page. Even a low click rate pays off at volume.
+Phishing casts a wide net, sending the same lure to many people. The message impersonates a bank, a delivery service, a SaaS vendor, or an internal team, and pushes the reader to click a link, open an attachment, or enter credentials on a fake page. Even a low click rate pays off at volume.
 
 ## Example
 

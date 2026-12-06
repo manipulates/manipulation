@@ -11,7 +11,7 @@ related: [foot-in-the-door, intimidation]
 
 Starting small to learn how much you can get away with.
 
-Category: [Influence and compliance](../README.md#influence-and-compliance)
+Filed under [Influence and compliance](../README.md#influence-and-compliance)
 
 ## What it is
 
@@ -23,7 +23,7 @@ A coworker starts with a slightly inappropriate comment, moves to personal quest
 
 ## In social engineering
 
-This is reconnaissance by elicitation. Early requests look harmless: which email client do you use, who handles vendor invoices, can you hold the door. Each answer or favor tells the attacker how far to push (MITRE ATT&CK T1598, Phishing for Information). Physical tailgating tests work the same way. Security teams should treat small anomalies as data and make reporting them easy and blame-free.
+This is reconnaissance by elicitation. Early requests look harmless, such as which email client you use, who handles vendor invoices, or whether you can hold the door. Each answer or favor tells the attacker how far to push (MITRE ATT&CK T1598, Phishing for Information). Physical tailgating tests work the same way. Security teams should treat small anomalies as data and make reporting them easy and blame-free.
 
 ## Signs
 
@@ -34,7 +34,7 @@ This is reconnaissance by elicitation. Early requests look harmless: which email
 ## What to do
 
 - Answer the first small violation, not the fifth
-- Be brief and clear: "That's not okay."
+- Be brief and clear. "That's not okay" is enough.
 - Keep a record if it continues
 - Report odd questions, even harmless ones, to your security team
 

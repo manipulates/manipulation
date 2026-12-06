@@ -11,7 +11,7 @@ related: [devaluation, intermittent-reinforcement, future-faking]
 
 Overwhelming affection and attention, early and fast, before the person knows you.
 
-Category: [Attachment and affection](../README.md#attachment-and-affection)
+Filed under [Attachment and affection](../README.md#attachment-and-affection)
 
 ## What it is
 

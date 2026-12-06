@@ -11,9 +11,9 @@ Abuse is not okay. Nothing here is a guide to controlling or deceiving people. T
 If you recognize your own situation here, it is not your fault, and you are not imagining it. These sites can help:
 
 - If you are in immediate danger, call your local emergency number (911 in the US).
-- National Domestic Violence Hotline (US): 1-800-799-7233, or text START to 88788, at [thehotline.org](https://www.thehotline.org).
-- Love Is Respect, for teens and young adults (US): 1-866-331-9474, or text LOVEIS to 22522, at [loveisrespect.org](https://www.loveisrespect.org).
-- Outside the US: [findahelpline.com](https://findahelpline.com) lists helplines by country.
+- In the US, the National Domestic Violence Hotline is at 1-800-799-7233, or text START to 88788 ([thehotline.org](https://www.thehotline.org)).
+- For teens and young adults in the US, Love Is Respect is at 1-866-331-9474, or text LOVEIS to 22522 ([loveisrespect.org](https://www.loveisrespect.org)).
+- Outside the US, [findahelpline.com](https://findahelpline.com) lists helplines by country.
 
 More resources, including where to report fraud and online scams, are in [HELP.md](HELP.md). Numbers change, so check them before relying on them.
 
@@ -101,7 +101,7 @@ The tactics above are the psychology. The pages below cover the attack technique
 | [Spearphishing](attacks/spearphishing.md) | Phishing tailored to one person or a small group, using researched detail. |
 | [Whaling](attacks/whaling.md) | Spearphishing aimed at senior executives, or impersonating them. |
 | [Smishing](attacks/smishing.md) | Phishing delivered by SMS or messaging apps. |
-| [Vishing](attacks/vishing.md) | Voice phishing: social engineering over the phone. |
+| [Vishing](attacks/vishing.md) | Social engineering over the phone, also called voice phishing. |
 | [Callback Phishing](attacks/callback-phishing.md) | An email with no link or attachment, only a phone number to call. |
 | [QR Code Phishing](attacks/qr-code-phishing.md) | Malicious QR codes that send people to fake login or payment pages. |
 | [Business Email Compromise](attacks/business-email-compromise.md) | Impersonating or hijacking a business email account to redirect payments or data. |

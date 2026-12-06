@@ -11,7 +11,7 @@ related: [fear-manipulation, silent-treatment, boundary-testing]
 
 Making someone uncomfortable enough that they agree to avoid the confrontation.
 
-Category: [Emotional pressure](../README.md#emotional-pressure)
+Filed under [Emotional pressure](../README.md#emotional-pressure)
 
 ## What it is
 
@@ -19,11 +19,11 @@ Aggressive body language, raised voices, veiled threats, or looming consequences
 
 ## What it looks like
 
-A manager stands over a desk, voice low: "I'd think very carefully before pushing back on this."
+A manager stands over a desk and says, voice low, "I'd think very carefully before pushing back on this."
 
 ## In social engineering
 
-Vishing callers pose as senior executives or law enforcement and escalate when challenged. Physical intruders bulldoze: "Do you know who I am?" Staff often comply because they fear getting in trouble. The control is organizational: written policy backed by management, so that following procedure is always protected, and a standard line like "I'm following procedure, you can escalate to my manager."
+Vishing callers pose as senior executives or law enforcement and escalate when challenged. Physical intruders bulldoze with "Do you know who I am?" Staff often comply because they fear getting in trouble. The control is organizational. Written policy backed by management protects staff who follow procedure, and a standard line like "I'm following procedure, you can escalate to my manager."
 
 ## Signs
 
@@ -33,7 +33,7 @@ Vishing callers pose as senior executives or law enforcement and escalate when c
 
 ## What to do
 
-- Safety first: you don't owe agreement under threat
+- Put safety first. You don't owe agreement under threat
 - Remove yourself from the situation if you can
 - Document incidents and involve HR, security, or the authorities
 - Revisit the decision later, away from the pressure

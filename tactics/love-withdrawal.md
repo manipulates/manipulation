@@ -11,7 +11,7 @@ related: [silent-treatment, intermittent-reinforcement]
 
 Pulling affection whenever someone disagrees, so they learn to chase approval.
 
-Category: [Attachment and affection](../README.md#attachment-and-affection)
+Filed under [Attachment and affection](../README.md#attachment-and-affection)
 
 ## What it is
 

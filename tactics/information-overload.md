@@ -11,7 +11,7 @@ related: [false-urgency, authority-bias]
 
 Burying someone in facts, excuses, and detail until they give up arguing.
 
-Category: [Reality distortion](../README.md#reality-distortion)
+Filed under [Reality distortion](../README.md#reality-distortion)
 
 ## What it is
 
@@ -23,7 +23,7 @@ A salesperson hides a contract question under ten minutes of figures, features, 
 
 ## In social engineering
 
-Pretexters drop internal system names, project codenames, and acronyms to sound legitimate. Phishing emails can include walls of legal boilerplate. Attackers also bury real activity in noise, such as floods of low-severity alerts. When a pretext starts to feel overwhelming, narrow it: ask for one item you can verify independently.
+Pretexters drop internal system names, project codenames, and acronyms to sound legitimate. Phishing emails can include walls of legal boilerplate. Attackers also bury real activity in noise, such as floods of low-severity alerts. When a pretext starts to feel overwhelming, narrow it and ask for one item you can verify independently.
 
 ## Signs
 

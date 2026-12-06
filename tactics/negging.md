@@ -11,7 +11,7 @@ related: [comparison, flattery, devaluation]
 
 A backhanded compliment that leaves the target trying to earn approval.
 
-Category: [Self-worth and rapport](../README.md#self-worth)
+Filed under [Self-worth and rapport](../README.md#self-worth)
 
 ## What it is
 
@@ -23,7 +23,7 @@ A put-down wrapped in praise knocks someone slightly off balance, and they start
 
 ## In social engineering
 
-Pride is a lever. "Most people fail this security check, but you seem sharper than that" invites the target to prove they are not most people. Phishing and pretexting scripts also use mild challenges to competence: "Someone in your role should already have access to this." The target proves themselves by complying.
+Pride is a lever. "Most people fail this security check, but you seem sharper than that" invites the target to prove they are not most people. Phishing and pretexting scripts also use mild challenges to competence, such as "Someone in your role should already have access to this." The target proves themselves by complying.
 
 ## Signs
 
@@ -33,7 +33,7 @@ Pride is a lever. "Most people fail this security check, but you seem sharper th
 
 ## What to do
 
-- Name it plainly: "That sounded like an insult. Did you mean it that way?"
+- Name it plainly by asking "That sounded like an insult. Did you mean it that way?"
 - Don't audition for someone who undermines you
 - Disengage if it continues
 

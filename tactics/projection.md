@@ -11,7 +11,7 @@ related: [gaslighting, playing-the-victim]
 
 Accusing the other person of exactly what you are doing.
 
-Category: [Reality distortion](../README.md#reality-distortion)
+Filed under [Reality distortion](../README.md#reality-distortion)
 
 ## What it is
 
@@ -23,7 +23,7 @@ A partner who is hiding their phone accuses you of being secretive. A coworker w
 
 ## In social engineering
 
-When an attacker is challenged to verify identity, a common move is to turn it around: "Why are you stalling? Do you understand what happens if this doesn't get done?" The target is now defending their diligence instead of checking the caller. A verification step is never an accusation, so say so at the start: "This is routine, I ask everybody."
+When an attacker is challenged to verify identity, a common move is to turn it around with "Why are you stalling? Do you understand what happens if this doesn't get done?" The target is now defending their diligence instead of checking the caller. A verification step is never an accusation, so say so at the start with "This is routine, I ask everybody."
 
 ## Signs
 
@@ -34,7 +34,7 @@ When an attacker is challenged to verify identity, a common move is to turn it a
 ## What to do
 
 - Return to the original question, as many times as it takes
-- Park the accusation: "We can talk about that after this."
+- Park the accusation with "We can talk about that after this."
 - Judge by behavior and evidence, not by who sounds more indignant
 
 ## Related

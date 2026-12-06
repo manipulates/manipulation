@@ -11,7 +11,7 @@ related: [social-proof, information-overload]
 
 Sounding confident and citing credentials so people stop questioning you.
 
-Category: [Influence and compliance](../README.md#influence-and-compliance)
+Filed under [Influence and compliance](../README.md#influence-and-compliance)
 
 ## What it is
 

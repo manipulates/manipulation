@@ -11,7 +11,7 @@ related: [intermittent-reinforcement, future-faking, playing-hard-to-get]
 
 Handing out just enough attention to keep someone hanging on, with no commitment.
 
-Category: [Attachment and affection](../README.md#attachment-and-affection)
+Filed under [Attachment and affection](../README.md#attachment-and-affection)
 
 ## What it is
 
@@ -19,7 +19,7 @@ Occasional texts, likes, and vague promises keep the target hopeful and availabl
 
 ## What it looks like
 
-A message every couple of weeks: "We should catch up soon!" It never turns into a plan. Contact picks up the moment you start pulling away.
+A message every couple of weeks says "We should catch up soon!" It never turns into a plan. Contact picks up the moment you start pulling away.
 
 ## In social engineering
 

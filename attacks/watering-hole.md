@@ -12,7 +12,7 @@ Compromising a website the target already trusts and visits.
 
 ## What it is
 
-Instead of reaching the target, the attacker infects a site they use: an industry forum, a vendor portal, a local news site. The social engineering is trust in a familiar place, and there may be no suspicious message at all.
+Instead of reaching the target, the attacker infects a site they use, such as an industry forum, a vendor portal, or a local news site. The social engineering is trust in a familiar place, and there may be no suspicious message at all.
 
 ## Example
 

@@ -36,4 +36,4 @@ Someone in a courier uniform walks in behind an employee carrying boxes. Nobody 
 - Make challenging strangers normal and supported
 - Use one-person-at-a-time entry in sensitive areas
 - Escort all visitors
-- Give people a polite script: "I'll walk you to reception."
+- Give people a polite line to use, such as "I'll walk you to reception."

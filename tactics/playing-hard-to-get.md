@@ -11,7 +11,7 @@ related: [scarcity, breadcrumbing, intermittent-reinforcement]
 
 Being unavailable often enough that the other person chases.
 
-Category: [Attachment and affection](../README.md#attachment-and-affection)
+Filed under [Attachment and affection](../README.md#attachment-and-affection)
 
 ## What it is
 
@@ -23,7 +23,7 @@ Slow replies, canceled plans, mixed signals, then sudden warmth when you start l
 
 ## In social engineering
 
-Social engineers call the purest form reverse social engineering: create a problem, such as a fake error pop-up with a support number, so the victim contacts the attacker. Because the victim initiated, they trust the call. Fake recruiters and investors play it too, being "only reachable on Telegram" so the target has to come to them.
+Social engineers call the purest form reverse social engineering. The attacker creates a problem, such as a fake error pop-up with a support number, so the victim contacts them. Because the victim initiated, they trust the call. Fake recruiters and investors play it too, being "only reachable on Telegram" so the target has to come to them.
 
 ## Signs
 

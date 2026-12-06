@@ -11,7 +11,7 @@ related: [authority-bias, triangulation]
 
 Claiming everyone already agrees so dissent feels lonely.
 
-Category: [Influence and compliance](../README.md#influence-and-compliance)
+Filed under [Influence and compliance](../README.md#influence-and-compliance)
 
 ## What it is
 

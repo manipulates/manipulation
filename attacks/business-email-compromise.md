@@ -37,7 +37,7 @@ A real vendor's mailbox is compromised. The attacker replies to an actual invoic
 - Verify any change to bank details by calling a known number
 - Require dual approval for wire transfers
 - Alert on mailbox rules and forwarding
-- Report immediately: a fast call to the bank can recall funds
+- Report immediately, because a fast call to the bank can sometimes recall funds
 
 ## Reference
 
