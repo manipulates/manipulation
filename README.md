@@ -6,9 +6,9 @@ The same levers work in both settings. A partner who love bombs and a scammer ru
 
 ## Read this first
 
-Abuse is not okay. Nothing here is a guide to controlling or deceiving people. The material is for education: to help people recognize manipulation and get out of it, and to help security teams see how attackers exploit people.
+Abuse is not okay. Nothing here is a guide to controlling or deceiving people. The material is for education to help people recognize manipulation and get out of it, and to help security teams see how attackers exploit people.
 
-If you recognize your own situation here, it is not your fault, and you are not imagining it. These can help:
+If you recognize your own situation here, it is not your fault, and you are not imagining it. These sites can help:
 
 - If you are in immediate danger, call your local emergency number (911 in the US).
 - National Domestic Violence Hotline (US): 1-800-799-7233, or text START to 88788, at [thehotline.org](https://www.thehotline.org).
