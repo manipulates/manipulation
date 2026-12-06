@@ -1,14 +1,14 @@
 # Manipulation and Social Engineering Field Guide
 
-A catalog of 30 manipulation tactics and 27 social engineering attack techniques. Each tactic entry covers what it is, what it looks like between people, how attackers use it in social engineering, the warning signs, and what to do about it.
+A catalog of 30 manipulation tactics and 27 social engineering attack techniques. Each tactic page describes the behavior, gives an example between people and an example from security, and ends with warning signs and what to do.
 
-The same psychological levers run through both worlds. A partner who love bombs and a scammer who runs a romance con are using the same playbook. Seeing it in one place makes it easier to recognize in the other.
+The same levers work in both settings. A partner who love bombs and a scammer running a romance con follow the same script, so learning to spot one helps with the other.
 
 ## Read this first
 
-Abuse is not okay. Nothing here is a guide to controlling, deceiving, or hurting anyone. This project exists for education: to help people recognize manipulation, name it, and get out of it, and to help security teams understand how attackers exploit people.
+Abuse is not okay. Nothing here is a guide to controlling or deceiving people. The material is for education: to help people recognize manipulation and get out of it, and to help security teams see how attackers exploit people.
 
-If you recognize your own situation in these pages, you are not imagining it, and it is not your fault. Help exists:
+If you recognize your own situation here, it is not your fault, and you are not imagining it. These can help:
 
 - If you are in immediate danger, call your local emergency number (911 in the US).
 - National Domestic Violence Hotline (US): 1-800-799-7233, or text START to 88788, at [thehotline.org](https://www.thehotline.org).
@@ -91,7 +91,7 @@ Persuasion and pressure techniques built to produce a yes. Most have ordinary ev
 
 ## Social engineering attacks
 
-The tactics above are the psychology. These are the attack techniques that put it to work, with real incidents, signs, and defenses for each. Every attack page links back to the tactics it uses, and every tactic page has an "In social engineering" section.
+The tactics above are the psychology. The pages below cover the attack techniques that put it to work, each with an example, warning signs, and defenses. Every attack page links to the tactics it uses, and every tactic page has an "In social engineering" section.
 
 | Attack | In short |
 |---|---|
@@ -131,4 +131,4 @@ Many of these overlap with normal social behavior. People flatter, hurry, and ci
 
 ## Status
 
-Work in progress. Entries are written from general knowledge of the psychology and security literature and have not yet been cited line by line. Corrections and sources are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Work in progress. The entries come from general knowledge of the psychology and security literature and have no citations yet. Corrections and sources are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)).
