@@ -1,22 +1,27 @@
 # Contributing
 
-Thanks for helping improve this guide.
+Corrections, sources, and new entries are welcome.
 
 ## Scope
 
-Entries should help people **recognize and respond to** manipulation. Avoid writing instructions that optimize someone's ability to manipulate others.
+Entries should help people recognize and respond to manipulation, in personal life and in security. Don't write instructions that optimize someone's ability to manipulate others. Describe the pattern, the mechanism, and the defense.
 
 ## Adding a tactic
 
-1. Copy an existing file in `tactics/` and rename it to the kebab-case slug (e.g. `love-bombing.md`).
+1. Copy an existing file in `tactics/` and rename it to the kebab-case slug.
 2. Fill in the front matter: `title`, `slug`, `category`, `number`, `summary`, `related`.
-3. Keep the section order: How it works, Example, Warning signs, How to respond, Related tactics.
-4. Add the tactic to the table in `README.md` under its category.
+3. Keep these sections: What it is, What it looks like, In social engineering, Signs, What to do, Related.
+4. Add a row to the table in `README.md`.
 5. Link related tactics by relative path.
+
+## Adding an attack technique
+
+Copy a file from `attacks/`. Keep the sections: What it is, Example, Tactics it relies on, Signs, Defenses, and an optional Reference. Link the tactics it uses. Prefer a documented public incident for the example and name the source.
 
 ## Style
 
-- Plain language, no jargon without explanation.
-- Describe behaviors and patterns, not diagnoses or people.
-- Cite sources where a claim relies on research (psychology, security).
-- Note legitimate uses where they exist.
+- Plain language. Explain jargon the first time.
+- Describe behaviors and patterns, never diagnose people.
+- Give concrete examples. Real incidents and public reports beat hypotheticals, and a source link beats both.
+- Say so when a tactic doesn't map well to security, rather than forcing it.
+- Write the way you would explain it to a friend.

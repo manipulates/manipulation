@@ -3,39 +3,42 @@ title: "Information Overload"
 slug: information-overload
 category: reality-distortion
 number: 19
-summary: "Throwing so many facts, excuses, and details at someone that they forget the argument."
+summary: "Burying someone in facts, excuses, and detail until they give up arguing."
 related: [false-urgency, authority-bias]
 ---
 
 # Information Overload
 
-> Throwing so many facts, excuses, and details at someone that they forget the argument.
+Burying someone in facts, excuses, and detail until they give up arguing.
 
-**Category:** [Reality Distortion](../README.md#reality-distortion)
+Category: [Reality distortion](../README.md#reality-distortion)
 
-## How it works
+## What it is
 
-A flood of claims, tangents, and jargon exhausts the listener. Checking it all is impractical, so they give up, defer, or agree to end the discomfort. Sometimes called the Gish gallop.
+A flood of claims, tangents, and jargon exhausts the listener. Checking everything is impractical, so they defer, or agree to make it stop. Debaters call a version of it the Gish gallop.
 
-## Example
+## What it looks like
 
-> A salesperson buries a contract question under ten minutes of figures, features, and exceptions.
+A salesperson hides a contract question under ten minutes of figures, features, and exceptions.
 
-## Warning signs
+## In social engineering
+
+Pretexters drop internal system names, project codenames, and acronyms to sound legitimate. Phishing emails can include walls of legal boilerplate. Attackers also bury real activity in noise, such as floods of low-severity alerts. When a pretext starts to feel overwhelming, narrow it: ask for one item you can verify independently.
+
+## Signs
 
 - You feel lost, tired, and rushed
 - Every answer opens three new topics
-- Your original question remains unanswered
-- You are tempted to just agree to be done
+- Your original question never gets an answer
 
-## How to respond
+## What to do
 
-- Ask for the one thing that matters most and a summary in writing
+- Ask for the one thing that matters most, in writing
 - Pick one point and stay on it
-- Say: "I need time to go through this."
+- "I need time to go through this."
 - Don't treat volume as evidence
 
-## Related tactics
+## Related
 
 - [False Urgency](false-urgency.md)
 - [Authority Bias](authority-bias.md)

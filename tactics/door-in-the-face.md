@@ -3,39 +3,42 @@ title: "Door-in-the-Face"
 slug: door-in-the-face
 category: influence-and-compliance
 number: 28
-summary: "Asking for something ridiculous first makes the real request look reasonable."
+summary: "Making an outrageous request first so the real one looks reasonable."
 related: [foot-in-the-door, false-urgency]
 ---
 
 # Door-in-the-Face
 
-> Asking for something ridiculous first makes the real request look reasonable.
+Making an outrageous request first so the real one looks reasonable.
 
-**Category:** [Influence and Compliance](../README.md#influence-and-compliance)
+Category: [Influence and compliance](../README.md#influence-and-compliance)
 
-## How it works
+## What it is
 
-A large request is refused, then a smaller one follows. The smaller request feels like a concession by the other person, which triggers reciprocity: we feel we should meet them halfway.
+A large request gets refused, then a smaller one follows. The smaller one feels like a concession, which triggers reciprocity: we feel we ought to meet them halfway.
 
-## Example
+## What it looks like
 
-> "Could you lend me $5,000? No? Okay, how about $500, then?"
+"Could you lend me five thousand? No? Okay, how about five hundred?"
 
-## Warning signs
+## In social engineering
 
-- The first ask is unreasonably big
-- The second ask arrives right after the refusal
+A caller asks for remote access to your computer or your admin credentials. You refuse, and they come back with "fine, just read me the six-digit code you just got." That code is the actual target. The small ask is the goal and the big ask is the setup. Never read out an MFA code to anyone, no matter how the request is framed.
+
+## Signs
+
+- The first ask is wildly large
+- The second ask arrives immediately after your refusal
 - You feel you owe a concession
-- The "compromise" was the goal all along
 
-## How to respond
+## What to do
 
 - Judge the second request on its own merits
-- Remember a concession on their side isn't a debt on yours
-- Pause before answering
-- Say no to both if you want to
+- A concession from them doesn't create a debt for you
+- Say no to both if that's your answer
+- Never share MFA codes
 
-## Related tactics
+## Related
 
 - [Foot-in-the-Door](foot-in-the-door.md)
 - [False Urgency](false-urgency.md)

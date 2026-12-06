@@ -3,39 +3,42 @@ title: "Devaluation"
 slug: devaluation
 category: attachment-and-affection
 number: 26
-summary: "Making someone feel incredibly special, then treating them as replaceable."
+summary: "Making someone feel uniquely special, then treating them as replaceable."
 related: [love-bombing, negging, love-withdrawal]
 ---
 
 # Devaluation
 
-> Making someone feel incredibly special, then treating them as replaceable.
+Making someone feel uniquely special, then treating them as replaceable.
 
-**Category:** [Attachment and Affection](../README.md#attachment-and-affection)
+Category: [Attachment and affection](../README.md#attachment-and-affection)
 
-## How it works
+## What it is
 
-Often the second phase of an idealize-devalue-discard cycle. After the target is attached, criticism, contempt, and indifference replace affection. The target works to get back the early attention.
+Often the second phase of an idealize, devalue, discard cycle. After the target is attached, criticism, contempt, or indifference replace the early attention, and the target works to win the early attention back.
 
-## Example
+## What it looks like
 
-> A partner who once called you perfect now criticizes everything you do and hints that others would be happy to have their attention.
+A partner who called you perfect now criticizes everything and hints that others would be glad to have their attention.
 
-## Warning signs
+## In social engineering
 
-- Sharp shift from praise to criticism with no clear cause
-- You are measured against the early "honeymoon" version
+In romance and investment scams this is the discard: the contact vanishes right after the final payment or once the victim stops being useful. In coercion cases, a compromised insider is treated as disposable once they have served their purpose. Fraud victims often feel shame at this stage, and that shame is part of why they don't report. Reporting early helps both you and other targets.
+
+## Signs
+
+- A sharp switch from praise to criticism with no cause
+- You are measured against the early honeymoon version
 - You feel you have to win them back
-- Your value seems to depend on their mood
 
-## How to respond
+## What to do
 
-- Recognize the change as theirs, not evidence of your worth
-- Reconnect with friends and sources of self-esteem
+- Recognize the shift as theirs, and no verdict on your worth
+- Reconnect with friends and other sources of self-esteem
 - Keep a record of how things changed
-- Consider the support of a counselor or trusted person
+- If you were defrauded, report it. It is not your fault
 
-## Related tactics
+## Related
 
 - [Love Bombing](love-bombing.md)
 - [Negging](negging.md)

@@ -3,39 +3,42 @@ title: "Intimidation"
 slug: intimidation
 category: emotional-pressure
 number: 30
-summary: "Making someone uncomfortable enough that they agree just to avoid confrontation."
+summary: "Making someone uncomfortable enough that they agree to avoid the confrontation."
 related: [fear-manipulation, silent-treatment, boundary-testing]
 ---
 
 # Intimidation
 
-> Making someone uncomfortable enough that they agree just to avoid confrontation.
+Making someone uncomfortable enough that they agree to avoid the confrontation.
 
-**Category:** [Emotional Pressure](../README.md#emotional-pressure)
+Category: [Emotional pressure](../README.md#emotional-pressure)
 
-## How it works
+## What it is
 
-Aggressive body language, raised voice, veiled threats, or looming consequences create fear of conflict. The target gives in to restore safety, not because they agree.
+Aggressive body language, raised voices, veiled threats, or looming consequences create fear of conflict. The target gives in to restore their own safety, and doesn't actually agree.
 
-## Example
+## What it looks like
 
-> A manager stands over a desk, voice lowered, and says: "I'd think very carefully before you push back on this."
+A manager stands over a desk, voice low: "I'd think very carefully before pushing back on this."
 
-## Warning signs
+## In social engineering
+
+Vishing callers pose as senior executives or law enforcement and escalate when challenged. Physical intruders bulldoze: "Do you know who I am?" Staff often comply because they fear getting in trouble. The control is organizational: written policy backed by management, so that following procedure is always protected, and a standard line like "I'm following procedure, you can escalate to my manager."
+
+## Signs
 
 - You agree mainly to end the confrontation
-- Physical presence or tone, not argument, is what pressures you
-- Veiled threats ("you'll regret this") appear
-- You walk on eggshells
+- Tone or presence is doing the persuading, not argument
+- Veiled threats such as "you'll regret this"
 
-## How to respond
+## What to do
 
-- Prioritize safety. You don't owe agreement under threat
-- Remove yourself from the situation when possible
-- Document incidents and involve HR, authorities, or trusted people
-- Revisit decisions later, away from the pressure
+- Safety first: you don't owe agreement under threat
+- Remove yourself from the situation if you can
+- Document incidents and involve HR, security, or the authorities
+- Revisit the decision later, away from the pressure
 
-## Related tactics
+## Related
 
 - [Fear Manipulation](fear-manipulation.md)
 - [Silent Treatment](silent-treatment.md)

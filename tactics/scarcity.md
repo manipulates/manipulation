@@ -3,39 +3,41 @@ title: "Scarcity"
 slug: scarcity
 category: influence-and-compliance
 number: 14
-summary: "Making your attention feel rare makes people want what they can't easily have."
+summary: "Making something feel rare so people want it more."
 related: [playing-hard-to-get, false-urgency]
 ---
 
 # Scarcity
 
-> Making your attention feel rare makes people want what they can't easily have.
+Making something feel rare so people want it more.
 
-**Category:** [Influence and Compliance](../README.md#influence-and-compliance)
+Category: [Influence and compliance](../README.md#influence-and-compliance)
 
-## How it works
+## What it is
 
-People assign more value to things that seem limited. The manipulator manufactures rarity (of time, availability, or access) to raise their perceived value or to push a quick decision.
+People value things more when they seem limited. The manipulator manufactures rarity of time, availability, or access to raise their own value or to force a fast decision.
 
-## Example
+## What it looks like
 
-> "I'm very selective about who I spend time with, and I only have one spot open."
+"I'm very selective about who I spend time with." "Only one spot left."
 
-## Warning signs
+## In social engineering
 
-- The "limited" supply is vague or can't be verified
-- Desire spikes as availability drops
-- You'd feel less interested if it were easy
-- The scarcity is tied to pressure to act now
+"Only 3 licenses left." "Your mailbox will be deleted in 24 hours." Ticket scams, limited giveaways, and fake flash sales all use it, often alongside a deadline. A claim of scarcity you can't independently verify is a pressure tactic, not information.
 
-## How to respond
+## Signs
 
-- Ask whether it's actually scarce or only presented that way
-- Wait: real opportunities survive a night's sleep
-- Decide your own criteria before engaging
-- Compare alternatives
+- The scarcity is vague or can't be verified
+- Interest jumps as availability drops
+- There is pressure to act now
 
-## Related tactics
+## What to do
+
+- Ask whether it is actually scarce, or only presented that way
+- Real opportunities survive a night's sleep
+- Go to the vendor's real site rather than the link you were sent
+
+## Related
 
 - [Playing Hard to Get](playing-hard-to-get.md)
 - [False Urgency](false-urgency.md)

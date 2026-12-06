@@ -3,39 +3,42 @@ title: "Playing the Victim"
 slug: playing-the-victim
 category: reality-distortion
 number: 18
-summary: "Starting the argument, hurting someone, and then becoming the person who needs the apology."
+summary: "Starting the fight, hurting someone, then becoming the one who needs an apology."
 related: [projection, guilt-tripping]
 ---
 
 # Playing the Victim
 
-> Starting the argument, hurting someone, and then becoming the person who needs the apology.
+Starting the fight, hurting someone, then becoming the one who needs an apology.
 
-**Category:** [Reality Distortion](../README.md#reality-distortion)
+Category: [Reality distortion](../README.md#reality-distortion)
 
-## How it works
+## What it is
 
-Also called DARVO (Deny, Attack, Reverse Victim and Offender). The manipulator denies the behavior, attacks the person raising it, and recasts themselves as the injured party.
+Psychologist Jennifer Freyd called one version of this DARVO: Deny, Attack, and Reverse Victim and Offender. The manipulator denies the behavior, attacks the person raising it, and recasts themselves as the injured party.
 
-## Example
+## What it looks like
 
-> "I can't believe you're accusing me of that after everything I've been through. You're the one hurting me right now."
+"I can't believe you're accusing me of that after everything I've been through. You're hurting me right now."
 
-## Warning signs
+## In social engineering
 
-- You came to raise a concern and left apologizing
-- They are consistently the wronged party in every story
-- Accountability gets replaced by self-pity or counterattack
-- Your hurt is never acknowledged
+Attackers pose as the person in need. A stranded traveler who lost their phone, a locked-out employee who will lose a client, a crying baby in the background of a call (a trick well known in social engineering competitions). The aim is to flip the target from gatekeeper to rescuer. Sympathy is welcome. It just isn't verification.
 
-## How to respond
+## Signs
 
-- Stay on the original topic: "I hear you're upset. I'd like to return to what I raised."
-- Don't accept a role reversal
+- You came to raise something and left apologizing
+- They are the wronged party in every story
+- Your hurt never gets acknowledged
+
+## What to do
+
+- Stay on the original topic: "I hear you're upset. I'd like to go back to what I raised."
 - Acknowledge real feelings without accepting false blame
 - Note the pattern across conflicts
+- Be kind and follow the verification process anyway
 
-## Related tactics
+## Related
 
 - [Projection](projection.md)
 - [Guilt Tripping](guilt-tripping.md)

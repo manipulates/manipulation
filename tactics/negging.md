@@ -3,40 +3,42 @@ title: "Negging"
 slug: negging
 category: self-worth
 number: 8
-summary: "A compliment with a small insult attached makes people try to prove themselves."
-related: [comparison, devaluation, flattery]
+summary: "A backhanded compliment that leaves the target trying to earn approval."
+related: [comparison, flattery, devaluation]
 ---
 
 # Negging
 
-> A compliment with a small insult attached makes people try to prove themselves.
+A backhanded compliment that leaves the target trying to earn approval.
 
-**Category:** [Self-Worth and Rapport](../README.md#self-worth)
+Category: [Self-worth and rapport](../README.md#self-worth)
 
-## How it works
+## What it is
 
-Backhanded remarks lower the target's confidence just enough that they seek the manipulator's approval. The mix of praise and put-down is deliberately disorienting, and any objection gets dismissed as a joke.
+A put-down wrapped in praise knocks someone slightly off balance, and they start working to win the speaker's approval. Objecting gets you told it was a joke, or that you're too sensitive.
 
-## Example
+## What it looks like
 
-> "You're really pretty for someone who doesn't try that hard."
+"You're really pretty for someone who doesn't try." "I'm impressed you got this far without a degree."
 
-## Warning signs
+## In social engineering
 
-- Compliments leave you feeling worse about yourself
-- You are told you're too sensitive when you object
-- You catch yourself working to earn their approval
-- The jabs stay just below the level where calling them out feels reasonable
+Pride is a lever. "Most people fail this security check, but you seem sharper than that" invites the target to prove they are not most people. Phishing and pretexting scripts also use mild challenges to competence: "Someone in your role should already have access to this." The target proves themselves by complying.
 
-## How to respond
+## Signs
+
+- Praise leaves you feeling worse
+- You catch yourself performing for their approval
+- The jabs sit just below the line where calling them out feels fair
+
+## What to do
 
 - Name it plainly: "That sounded like an insult. Did you mean it that way?"
-- Don't audition for approval from someone who undermines you
-- Notice how you feel after being around them
+- Don't audition for someone who undermines you
 - Disengage if it continues
 
-## Related tactics
+## Related
 
 - [Comparison](comparison.md)
-- [Devaluation](devaluation.md)
 - [Flattery](flattery.md)
+- [Devaluation](devaluation.md)

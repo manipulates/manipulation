@@ -3,39 +3,41 @@ title: "Mirroring"
 slug: mirroring
 category: self-worth
 number: 3
-summary: "Act like someone else and they may think you share the same personality."
+summary: "Copying someone's style, interests, and views so they feel an instant connection."
 related: [flattery, love-bombing]
 ---
 
 # Mirroring
 
-> Act like someone else and they may think you share the same personality.
+Copying someone's style, interests, and views so they feel an instant connection.
 
-**Category:** [Self-Worth and Rapport](../README.md#self-worth)
+Category: [Self-worth and rapport](../README.md#self-worth)
 
-## How it works
+## What it is
 
-Copying someone's posture, speech, interests, and values creates fast rapport and the feeling of being deeply understood. Mild mirroring is normal social behavior. As manipulation, it fabricates a connection so the target lowers their guard, and it can fall apart once the mask slips.
+People mirror each other naturally in friendly conversation, and mirroring on purpose is a standard rapport technique in sales and negotiation. It turns into manipulation when the match is fabricated to lower someone's guard. The target feels understood and extends trust faster than they otherwise would.
 
-## Example
+## What it looks like
 
-> You mention a niche hobby and a new acquaintance suddenly shares every opinion you hold, down to the same phrases.
+A new acquaintance shares every hobby and opinion you mention, picks up your phrases, and seems like a different person around other people.
 
-## Warning signs
+## In social engineering
 
-- A near-perfect match on every interest and value, with no disagreement
-- Their personality shifts depending on who they are with
-- Details of their past are vague or change between tellings
-- The "connection" cools quickly once they have what they want
+Rapport is step one of most pretexting. An attacker who has read your LinkedIn, conference talks, or posts opens with shared interests, a mutual contact, or your own jargon. Vishing callers match tone and pace. Shared context is cheap for an attacker because OSINT makes it free, so rapport can't count as verification. Callback to a number you already have does.
 
-## How to respond
+## Signs
 
-- Ask open-ended questions where a mirror has to invent specifics
-- Look for friction: real people disagree with you sometimes
-- Meet them in different settings and with other people
-- Let trust be built from behavior over time
+- Near-perfect agreement on everything
+- They know a lot about you and you know little about them
+- Their details change from one telling to the next
 
-## Related tactics
+## What to do
+
+- Ask open questions that need specifics you can check
+- Disagree mildly and see what happens
+- Verify identity through a separate channel before acting on any request
+
+## Related
 
 - [Flattery](flattery.md)
 - [Love Bombing](love-bombing.md)

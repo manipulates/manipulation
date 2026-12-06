@@ -3,39 +3,42 @@ title: "Gaslighting"
 slug: gaslighting
 category: reality-distortion
 number: 1
-summary: "Repeat a lie confidently enough and the target starts questioning their own reality."
+summary: "Denying or rewriting what happened until the other person stops trusting their own memory."
 related: [selective-memory, projection, information-overload]
 ---
 
 # Gaslighting
 
-> Repeat a lie confidently enough and the target starts questioning their own reality.
+Denying or rewriting what happened until the other person stops trusting their own memory.
 
-**Category:** [Reality Distortion](../README.md#reality-distortion)
+Category: [Reality distortion](../README.md#reality-distortion)
 
-## How it works
+## What it is
 
-The manipulator denies events, rewrites what was said, or insists the target is misremembering or "too sensitive." Over time the target relies on the manipulator's version of reality because their own feels unreliable. Confidence and repetition do most of the work.
+Gaslighting is repeated denial, contradiction, or rewriting of events so the target starts doubting what they saw, heard, or remember. One disputed memory is just a disagreement. It becomes gaslighting when it happens again and again, always runs in the same direction, and ends with the target apologizing. The term comes from the 1938 play Gas Light.
 
-## Example
+## What it looks like
 
-> "I never said that. You always twist my words. Maybe you should get some rest, you're not remembering things right."
+"I never said that." "You're remembering it wrong." "You're being dramatic." A partner moves your keys, then tells you that you're losing it. A manager gives an instruction out loud, then denies it when the project goes badly.
 
-## Warning signs
+## In social engineering
 
-- You keep a record of events because you no longer trust your memory
-- You apologize often without knowing what for
-- You feel confused after conversations that used to feel simple
-- Your concerns are labeled as overreactions or instability
+Attackers use a mild version to skip verification: "Security signed off on this last week, didn't you get the email?" The target can't remember any such email, assumes they missed it, and goes along. After an incident, a compromised user may be told the odd login was theirs. The fix is to make approvals checkable in a ticket or log, so that nobody's memory is the test. Technology-facilitated abuse (stalkerware, a remotely controlled smart home) is gaslighting with tooling: lights change and the thermostat moves, and the victim is told it's in their head.
 
-## How to respond
+## Signs
 
-- Write things down at the time they happen (notes, saved messages)
-- Check your perception with someone you trust who is outside the situation
-- State what you observed without arguing about it: "That is what I remember. We see it differently."
-- Notice the pattern, not any single incident
+- You keep screenshots and notes "just in case"
+- You apologize without being sure what for
+- You run your memory past a friend before raising anything
 
-## Related tactics
+## What to do
+
+- Write things down when they happen: date, who, what was said
+- Compare notes with someone outside the situation
+- State your version once, calmly, without trying to win the argument
+- At work, confirm approvals and instructions in writing or in the ticketing system
+
+## Related
 
 - [Selective Memory](selective-memory.md)
 - [Projection](projection.md)

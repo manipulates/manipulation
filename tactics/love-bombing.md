@@ -3,39 +3,43 @@ title: "Love Bombing"
 slug: love-bombing
 category: attachment-and-affection
 number: 2
-summary: "Overwhelming attention at the start builds attachment before red flags show."
+summary: "Overwhelming affection and attention, early and fast, before the person knows you."
 related: [devaluation, intermittent-reinforcement, future-faking]
 ---
 
 # Love Bombing
 
-> Overwhelming attention at the start builds attachment before red flags show.
+Overwhelming affection and attention, early and fast, before the person knows you.
 
-**Category:** [Attachment and Affection](../README.md#attachment-and-affection)
+Category: [Attachment and affection](../README.md#attachment-and-affection)
 
-## How it works
+## What it is
 
-Intense flattery, constant contact, big gestures, and fast declarations of commitment create emotional investment and a sense of debt. The pace leaves no room for the target to evaluate the person. Later, withdrawal of that intensity becomes leverage.
+Love bombing floods someone with praise, messages, gifts, and talk about the future in the first days or weeks. The target feels chosen, and feels they owe something back. When the intensity drops later, the target works to get it back. Plenty of people are just enthusiastic at the start, so the real test is what happens when you ask to slow down.
 
-## Example
+## What it looks like
 
-> Within a week: "I've never felt this way about anyone. You're my soulmate. Let's move in together."
+Dozens of messages a day. "I've never met anyone like you" in week one. Pressure to cancel plans with friends, a quick push toward exclusivity or moving in. Asking for space gets sulking or anger.
 
-## Warning signs
+## In social engineering
 
-- Intensity far outpaces how well you actually know each other
-- Pressure to commit, exclusivity, or share everything quickly
-- Affection that turns into hurt or anger when you want space
-- Your friends express concern and you are urged to ignore them
+Romance scams and "pig butchering" investment fraud run on this. A stranger makes contact on a dating app or social platform, becomes affectionate within days, then steers the conversation to a trading platform or a sudden money emergency. The FBI's IC3 reports consistently put romance and investment fraud among the costliest categories of cybercrime. The same warmth shows up in targeted attacks, where a friendly "colleague" befriends a new hire. Treat speed of intimacy plus any request for money, crypto, or gift cards as a stop sign, however real it feels. Reverse image search profile photos.
 
-## How to respond
+## Signs
 
-- Slow the pace on purpose and see how they react
-- Keep your normal routines, friends, and time alone
-- Judge consistency over time, not intensity in the moment
-- Treat anger at a reasonable boundary as information
+- Intimacy runs well ahead of how much you actually know them
+- Your friends are described as jealous or negative
+- The conversation moves quickly to a private app
+- Slowing down gets you guilt or anger
 
-## Related tactics
+## What to do
+
+- Slow the pace on purpose and watch how they take it
+- Keep seeing your friends and keeping your routine
+- Never send money to someone you have not met in person
+- Describe the situation to someone outside it and listen to how it sounds
+
+## Related
 
 - [Devaluation](devaluation.md)
 - [Intermittent Reinforcement](intermittent-reinforcement.md)

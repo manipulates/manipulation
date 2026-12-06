@@ -3,39 +3,42 @@ title: "Authority Bias"
 slug: authority-bias
 category: influence-and-compliance
 number: 21
-summary: "Sounding confident and mentioning credentials makes people assume you know what you're talking about."
+summary: "Sounding confident and citing credentials so people stop questioning you."
 related: [social-proof, information-overload]
 ---
 
 # Authority Bias
 
-> Sounding confident and mentioning credentials makes people assume you know what you're talking about.
+Sounding confident and citing credentials so people stop questioning you.
 
-**Category:** [Influence and Compliance](../README.md#influence-and-compliance)
+Category: [Influence and compliance](../README.md#influence-and-compliance)
 
-## How it works
+## What it is
 
-We tend to defer to perceived experts, titles, uniforms, and confident delivery. The manipulator uses credentials (real or implied) to bypass scrutiny of their actual claims.
+We defer to titles, uniforms, and a confident manner. A manipulator can use real or implied credentials to keep their claims from being examined.
 
-## Example
+## What it looks like
 
-> "As a doctor with 20 years of experience, I can tell you that you don't need a second opinion."
+"As a doctor with twenty years of experience, I'm telling you that you don't need a second opinion."
 
-## Warning signs
+## In social engineering
+
+Business email compromise (CEO fraud) is the headline case and consistently ranks among the highest-loss crimes in FBI IC3 data. Attackers also pose as IT, auditors, police, or vendors, and show up in a hi-vis vest or with a lanyard (MITRE ATT&CK T1656, Impersonation). Verify authority through process and not tone. Organizations should make it normal and safe for junior staff to challenge a senior name.
+
+## Signs
 
 - Credentials are cited instead of evidence
-- Questions are treated as disrespectful
+- Questions are treated as disrespect
 - The expertise doesn't match the topic
-- Confidence is high but sources are missing
 
-## How to respond
+## What to do
 
 - Ask for sources and reasoning
-- Check credentials and relevance independently
-- Seek a second opinion on anything high-stakes
-- Remember experts can be wrong too
+- Check credentials independently
+- Get a second opinion on anything high stakes
+- Remember that experts are sometimes wrong
 
-## Related tactics
+## Related
 
 - [Social Proof](social-proof.md)
 - [Information Overload](information-overload.md)

@@ -3,39 +3,42 @@ title: "Triangulation"
 slug: triangulation
 category: emotional-pressure
 number: 7
-summary: "Bringing a third person in turns jealousy and insecurity into leverage."
+summary: "Pulling a third person into a two-person problem."
 related: [comparison, social-proof]
 ---
 
 # Triangulation
 
-> Bringing a third person in turns jealousy and insecurity into leverage.
+Pulling a third person into a two-person problem.
 
-**Category:** [Emotional Pressure](../README.md#emotional-pressure)
+Category: [Emotional pressure](../README.md#emotional-pressure)
 
-## How it works
+## What it is
 
-A third party (an ex, a coworker, a family member) is introduced as comparison, rival, ally, or messenger. The target competes for approval, or the manipulator avoids direct conflict by routing it through someone else.
+The manipulator brings in an ex, a coworker, a relative, or "everyone" as a rival, an ally, or a messenger. The target competes for approval, or the manipulator avoids direct conflict by routing it through someone else.
 
-## Example
+## What it looks like
 
-> "My ex never made a fuss about this." Or: "Everyone in the family thinks you're being difficult. I'm only passing it along."
+"My ex never had a problem with this." "Everyone in the family thinks you're being difficult, I'm just passing it on." You hear about the argument from a third person first.
 
-## Warning signs
+## In social engineering
 
-- Other people are cited as support or as rivals for your position
-- You hear about disagreements secondhand instead of directly
-- You feel pushed to compete or to prove yourself
-- Messages from others contradict what you were told
+Name-dropping and borrowed authority: "Dana in finance said you'd handle this." "The CEO asked me to reach out." The third party is absent and can't contradict the story. In business email compromise, attackers often keep finance and the impersonated executive in separate threads so nobody compares notes. Contact the named person directly, using details you already had.
 
-## How to respond
+## Signs
 
-- Go directly to the person involved and check the story
-- Refuse to compete: "I'm not going to compare myself to anyone."
-- Ask the manipulator to speak for themselves, not for others
-- Keep communication transparent in group situations
+- Absent people are quoted as support
+- You get secondhand reports of what someone supposedly said
+- You feel pushed to compete with someone
 
-## Related tactics
+## What to do
+
+- Go to the person involved and check the story
+- Decline to compare: "I'm not going to compete with anyone."
+- Ask the speaker to speak for themselves
+- At work, confirm any "X told me to" request with X
+
+## Related
 
 - [Comparison](comparison.md)
 - [Social Proof](social-proof.md)

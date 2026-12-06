@@ -3,39 +3,42 @@ title: "Social Proof"
 slug: social-proof
 category: influence-and-compliance
 number: 22
-summary: "Saying everybody agrees makes disagreeing feel like joining the unpopular team."
+summary: "Claiming everyone already agrees so dissent feels lonely."
 related: [authority-bias, triangulation]
 ---
 
 # Social Proof
 
-> Saying everybody agrees makes disagreeing feel like joining the unpopular team.
+Claiming everyone already agrees so dissent feels lonely.
 
-**Category:** [Influence and Compliance](../README.md#influence-and-compliance)
+Category: [Influence and compliance](../README.md#influence-and-compliance)
 
-## How it works
+## What it is
 
-People use others' behavior as a shortcut for what's correct. Claims of consensus ("everyone's doing it") can be exaggerated or invented, making dissent feel costly.
+People use what others do as a shortcut for what's right. Claims of consensus can be exaggerated or invented, which makes disagreement feel costly.
 
-## Example
+## What it looks like
 
-> "All your friends already signed up. You don't want to be the only one left out."
+"All your friends already signed up." "Nobody else has a problem with this."
 
-## Warning signs
+## In social engineering
 
-- The consensus is claimed but not shown
-- You're worried about standing out
+Fake reviews, bought followers, and inflated star and download counts on malicious packages in public registries all manufacture it. Phishing says "your whole team has already completed this training." Before installing a dependency, check the maintainer, the repository history, and the exact package name. Popularity numbers can be faked.
+
+## Signs
+
+- The consensus is claimed but never shown
 - Numbers are vague ("everyone", "most people")
-- Dissent is described as strange or backward
+- You worry about standing out
 
-## How to respond
+## What to do
 
-- Ask who, specifically, and verify
+- Ask who, specifically, and check
 - Separate popularity from correctness
-- Ask what you would decide if nobody else knew
-- Check independent reviews and sources
+- Ask what you'd decide if no one else knew
+- Check independent sources
 
-## Related tactics
+## Related
 
 - [Authority Bias](authority-bias.md)
 - [Triangulation](triangulation.md)

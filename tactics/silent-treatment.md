@@ -3,39 +3,42 @@ title: "Silent Treatment"
 slug: silent-treatment
 category: emotional-pressure
 number: 4
-summary: "Saying nothing makes the other person overthink everything."
-related: [love-withdrawal, intimidation]
+summary: "Going silent as punishment until the other person gives in."
+related: [love-withdrawal, false-urgency]
 ---
 
 # Silent Treatment
 
-> Saying nothing makes the other person overthink everything.
+Going silent as punishment until the other person gives in.
 
-**Category:** [Emotional Pressure](../README.md#emotional-pressure)
+Category: [Emotional pressure](../README.md#emotional-pressure)
 
-## How it works
+## What it is
 
-Withholding communication as punishment, rather than taking a break to cool off, makes the target anxious, guessing, and eager to repair things on the manipulator's terms. Silence is ambiguous, so the target fills it with worst-case assumptions.
+Taking a break to cool off is healthy: you say you need time and roughly when you'll be back. The silent treatment is different. It's open-ended and aimed at the other person, and it works by making them anxious enough to apologize or concede, usually on the silent person's terms.
 
-## Example
+## What it looks like
 
-> After a disagreement, a partner stops answering messages for days and acts as if you aren't there, until you apologize.
+Messages left on read for days. Short answers. Acting as if you aren't in the room. Warmth returns once you apologize.
 
-## Warning signs
+## In social engineering
 
-- Silence is used to punish, with no mention of when or how it will end
-- You rush to apologize to end the discomfort
+Pure silence is rare in attacks, but unavailability is common. Business email compromise scripts often include "I'm in a meeting and can't talk, just handle it by email." That line exists to block the phone call that would expose the fraud. Scammers also go quiet when a victim hesitates, then come back with a fresh crisis. An unreachable executive combined with an urgent payment request is a reason to verify through a second channel, not to hurry.
+
+## Signs
+
+- The silence has no end date and no explanation
+- You find yourself chasing
 - Contact resumes only after you concede
-- It happens repeatedly around the same kinds of disagreement
 
-## How to respond
+## What to do
 
-- Name the difference between a break and a punishment: "I'm fine with time, tell me when we can talk."
-- Avoid chasing or over-explaining
-- Keep your own routine and support network active
-- Be honest that repeated stonewalling is a dealbreaker if it is
+- Name the difference: "I'm fine with space. Tell me when you'd like to talk."
+- Don't chase or over-explain
+- If it repeats, treat the pattern as information about the relationship
+- At work, call a known number when an executive suddenly can only be reached by email
 
-## Related tactics
+## Related
 
 - [Love Withdrawal](love-withdrawal.md)
-- [Intimidation](intimidation.md)
+- [False Urgency](false-urgency.md)

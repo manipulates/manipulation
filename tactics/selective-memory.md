@@ -3,39 +3,42 @@ title: "Selective Memory"
 slug: selective-memory
 category: reality-distortion
 number: 29
-summary: "Remembering what makes you look good and conveniently forgetting everything else."
+summary: "Remembering what flatters you and forgetting the rest."
 related: [gaslighting, playing-the-victim]
 ---
 
 # Selective Memory
 
-> Remembering what makes you look good and conveniently forgetting everything else.
+Remembering what flatters you and forgetting the rest.
 
-**Category:** [Reality Distortion](../README.md#reality-distortion)
+Category: [Reality distortion](../README.md#reality-distortion)
 
-## How it works
+## What it is
 
-Facts that favor the manipulator are recalled in detail; inconvenient ones are forgotten, minimized, or reinterpreted. It keeps accountability off them and can slide into gaslighting when it contradicts the target's firsthand account.
+Facts that favor the manipulator come back in detail. Inconvenient ones are forgotten, minimized, or reinterpreted. It keeps accountability off them, and it slides into gaslighting when it contradicts the target's firsthand account.
 
-## Example
+## What it looks like
 
-> "I don't remember saying that. But I do remember how I helped you with the move last year."
+"I don't remember saying that. But I do remember how I helped you move last year."
 
-## Warning signs
+## In social engineering
 
-- Their memory is detailed for wins and blank for conflicts
+Attackers invent shared history: "As we discussed on the call last Tuesday." There was no call, but the target doesn't want to seem forgetful. After incidents, stakeholders can also rewrite timelines to protect themselves. Logs, tickets, and timestamps should be the source of truth, and blameless postmortems keep memory from being the only record.
+
+## Signs
+
+- Their memory is vivid for wins and blank for conflicts
 - Past promises "never happened"
-- Your account is regularly challenged
 - Accountability dissolves into vagueness
 
-## How to respond
+## What to do
 
 - Keep records and shared timelines
-- Use written confirmations for agreements
-- Calmly restate the facts
-- Don't depend on their recollection for important matters
+- Confirm agreements in writing
+- Restate the facts calmly
+- Don't rely on anyone else's recollection for things that matter
 
-## Related tactics
+## Related
 
 - [Gaslighting](gaslighting.md)
 - [Playing the Victim](playing-the-victim.md)

@@ -3,39 +3,42 @@ title: "Future Faking"
 slug: future-faking
 category: attachment-and-affection
 number: 12
-summary: "Promising an incredible future while doing nothing to make it happen."
+summary: "Promising a great future together while doing nothing to bring it about."
 related: [love-bombing, breadcrumbing]
 ---
 
 # Future Faking
 
-> Promising an incredible future while doing nothing to make it happen.
+Promising a great future together while doing nothing to bring it about.
 
-**Category:** [Attachment and Affection](../README.md#attachment-and-affection)
+Category: [Attachment and affection](../README.md#attachment-and-affection)
 
-## How it works
+## What it is
 
-Grand, detailed plans (trips, marriage, a business) create hope and investment now. The promises cost nothing and are rarely acted on, but they keep the target patient and compliant.
+Big, detailed plans (a trip, a house, marriage, a business) create hope and investment now. The promises cost nothing and rarely get acted on, but they keep the target patient and compliant.
 
-## Example
+## What it looks like
 
-> "Next year we'll buy a house by the lake and travel the world." Meanwhile, there is no concrete step toward any of it.
+"Next year we'll buy a place by the lake." Nothing concrete happens in the meantime, and questions about specifics are met with annoyance.
 
-## Warning signs
+## In social engineering
 
-- Big promises, no timeline or action
+Most advance-fee and investment fraud is future faking: the big payout is always one more fee, tax, or deposit away. Fake job offers promise a salary and a start date. Fake investment dashboards show gains that can't be withdrawn. A payout that requires you to pay first is a scam signature.
+
+## Signs
+
+- Big promises, no dates or steps
 - Plans are always "soon" or "once things calm down"
 - Present behavior doesn't match the story about the future
-- Questions about specifics get deflection or annoyance
 
-## How to respond
+## What to do
 
 - Ask for concrete next steps and dates
 - Weigh actions over statements
-- Track which promises were actually kept
-- Decide based on the present relationship
+- Keep a list of promises that were actually kept
+- Never pay to receive money
 
-## Related tactics
+## Related
 
 - [Love Bombing](love-bombing.md)
 - [Breadcrumbing](breadcrumbing.md)

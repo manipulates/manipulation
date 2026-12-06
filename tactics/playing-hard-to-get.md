@@ -3,39 +3,42 @@ title: "Playing Hard to Get"
 slug: playing-hard-to-get
 category: attachment-and-affection
 number: 25
-summary: "Being unavailable just often enough makes someone wonder why they want your attention so badly."
+summary: "Being unavailable often enough that the other person chases."
 related: [scarcity, breadcrumbing, intermittent-reinforcement]
 ---
 
 # Playing Hard to Get
 
-> Being unavailable just often enough makes someone wonder why they want your attention so badly.
+Being unavailable often enough that the other person chases.
 
-**Category:** [Attachment and Affection](../README.md#attachment-and-affection)
+Category: [Attachment and affection](../README.md#attachment-and-affection)
 
-## How it works
+## What it is
 
-Calculated unavailability signals high value and creates a chase. Ordinary busyness or shyness isn't manipulation; the tactic is deliberate withholding to raise the target's investment.
+Deliberate unavailability signals high value and creates a chase. Ordinary busyness or shyness isn't manipulation. The tactic is withholding on purpose to raise the target's investment.
 
-## Example
+## What it looks like
 
-> Slow replies, canceled plans, and mixed signals, followed by sudden warmth when you start losing interest.
+Slow replies, canceled plans, mixed signals, then sudden warmth when you start losing interest.
 
-## Warning signs
+## In social engineering
 
-- Availability seems to track your interest level
-- Hot-and-cold patterns with no explanation
-- You are doing most of the pursuing
-- You think about them more because of the uncertainty
+Social engineers call the purest form reverse social engineering: create a problem, such as a fake error pop-up with a support number, so the victim contacts the attacker. Because the victim initiated, they trust the call. Fake recruiters and investors play it too, being "only reachable on Telegram" so the target has to come to them.
 
-## How to respond
+## Signs
 
-- Match effort rather than overinvest
+- Their availability tracks your interest level
+- Hot-and-cold with no explanation
+- You do most of the pursuing
+
+## What to do
+
+- Match effort and don't over-invest
 - Ask directly about interest and intentions
-- Notice whether you like them or the chase
+- Be wary of any support line you found through a pop-up or an unsolicited message
 - Choose clarity over mystery
 
-## Related tactics
+## Related
 
 - [Scarcity](scarcity.md)
 - [Breadcrumbing](breadcrumbing.md)

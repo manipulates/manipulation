@@ -3,39 +3,42 @@ title: "Boundary Testing"
 slug: boundary-testing
 category: influence-and-compliance
 number: 20
-summary: "Starting with a tiny violation to see how much you can get away with."
+summary: "Starting small to learn how much you can get away with."
 related: [foot-in-the-door, intimidation]
 ---
 
 # Boundary Testing
 
-> Starting with a tiny violation to see how much you can get away with.
+Starting small to learn how much you can get away with.
 
-**Category:** [Influence and Compliance](../README.md#influence-and-compliance)
+Category: [Influence and compliance](../README.md#influence-and-compliance)
 
-## How it works
+## What it is
 
-Small intrusions (a joke, a touch, an overstep, a favor) check how the target responds. If there's no resistance, the next step is slightly bigger. The target's silence is treated as consent.
+Small intrusions (a joke, a touch, a favor, a stretched rule) show how the target responds. If there's no resistance, the next step is a bit bigger. Silence gets read as consent.
 
-## Example
+## What it looks like
 
-> A coworker starts with a slightly inappropriate comment, then escalates to personal questions, then to demanding private time.
+A coworker starts with a slightly inappropriate comment, moves to personal questions, then to expecting private time with you.
 
-## Warning signs
+## In social engineering
+
+This is reconnaissance by elicitation. Early requests look harmless: which email client do you use, who handles vendor invoices, can you hold the door. Each answer or favor tells the attacker how far to push (MITRE ATT&CK T1598, Phishing for Information). Physical tailgating tests work the same way. Security teams should treat small anomalies as data and make reporting them easy and blame-free.
+
+## Signs
 
 - Each overstep is small enough to excuse
-- Your reaction is tested, and your no is met with smiles or "just kidding"
-- Escalation is gradual
-- You start to lower your own standards
+- Your "no" is met with a smile or "just kidding"
+- The pushes escalate gradually
 
-## How to respond
+## What to do
 
-- Respond to the first small violation, not the fifth
-- Be clear and brief: "That's not okay."
+- Answer the first small violation, not the fifth
+- Be brief and clear: "That's not okay."
 - Keep a record if it continues
-- Escalate to someone with authority when needed
+- Report odd questions, even harmless ones, to your security team
 
-## Related tactics
+## Related
 
 - [Foot-in-the-Door](foot-in-the-door.md)
 - [Intimidation](intimidation.md)

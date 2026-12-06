@@ -3,39 +3,41 @@ title: "Comparison"
 slug: comparison
 category: self-worth
 number: 27
-summary: "Making someone feel inadequate by comparing them to people who supposedly do everything better."
+summary: "Making someone feel inadequate by measuring them against people who supposedly do it better."
 related: [triangulation, negging, moving-the-goalposts]
 ---
 
 # Comparison
 
-> Making someone feel inadequate by comparing them to people who supposedly do everything better.
+Making someone feel inadequate by measuring them against people who supposedly do it better.
 
-**Category:** [Self-Worth and Rapport](../README.md#self-worth)
+Category: [Self-worth and rapport](../README.md#self-worth)
 
-## How it works
+## What it is
 
-Unfavorable comparisons (to an ex, a sibling, a coworker) create insecurity and a sense of competition. The target tries to catch up with a standard that can't be verified or met.
+Unflattering comparisons to an ex, a sibling, or a coworker create insecurity and competition. The target chases a standard that can't be checked or met.
 
-## Example
+## What it looks like
 
-> "Why can't you be more like your sister? She never needs reminding."
+"Why can't you be more like your sister? She never needs reminding."
 
-## Warning signs
+## In social engineering
 
-- You are regularly measured against others
-- The comparison people are idealized or absent
-- You feel in competition for basic respect
-- Your strengths are never part of the comparison
+Compliance pressure by comparison: "Everyone else on your team already did this." "Your competitor signed last week." A caution for defenders: phishing simulations that publicly shame employees who click tend to backfire, since people stop reporting for fear of being singled out. Reward reporting, and don't rank people by failure.
 
-## How to respond
+## Signs
+
+- You're regularly measured against others
+- The comparison figures are idealized or absent
+- Your strengths never appear in the comparison
+
+## What to do
 
 - Decline to compete: "I'm not them, and I'm not trying to be."
-- Ask what specifically they want changed
-- Notice whether the standard is real
-- Value your own progress by your own measures
+- Ask what specifically they want to change
+- Judge your progress by your own measures
 
-## Related tactics
+## Related
 
 - [Triangulation](triangulation.md)
 - [Negging](negging.md)

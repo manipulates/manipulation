@@ -3,39 +3,41 @@ title: "Foot-in-the-Door"
 slug: foot-in-the-door
 category: influence-and-compliance
 number: 23
-summary: "Starting with a tiny favor, then upgrading it into something you'd never have agreed to originally."
+summary: "Starting with a tiny favor, then scaling it up to something you'd never have agreed to first."
 related: [door-in-the-face, boundary-testing]
 ---
 
 # Foot-in-the-Door
 
-> Starting with a tiny favor, then upgrading it into something you'd never have agreed to originally.
+Starting with a tiny favor, then scaling it up to something you'd never have agreed to first.
 
-**Category:** [Influence and Compliance](../README.md#influence-and-compliance)
+Category: [Influence and compliance](../README.md#influence-and-compliance)
 
-## How it works
+## What it is
 
-Agreeing to a small request shifts our self-image ("I'm someone who helps") and makes us consistent with larger requests that follow. Each step seems minor compared with the last.
+Saying yes to a small request shifts how we see ourselves ("I'm helpful") and makes us consistent with bigger requests that follow. Each step looks small next to the last.
 
-## Example
+## What it looks like
 
-> "Can you just sign this petition?" becomes "Can you donate?" becomes "Can you collect donations for us?"
+"Can you sign this petition?" becomes "Can you donate?" becomes "Can you collect donations for us?"
 
-## Warning signs
+## In social engineering
+
+A pretexter asks something trivial first: confirm a name, forward an email, which VPN client you use. Then the real ask arrives, such as helping to "install an update". Because you've already helped twice, refusing feels inconsistent. Evaluate each request on its own merits and track the sequence of requests from the same contact.
+
+## Signs
 
 - The requests keep growing
 - You agree because of what you agreed to before
 - No single step feels like the big one
-- You're told it's too late to back out
 
-## How to respond
+## What to do
 
 - Ask: "If this had been the first request, would I agree?"
-- It's okay to stop at any step
+- It's fine to stop at any step
 - Notice a pattern of escalating asks
-- Say no without feeling inconsistent
 
-## Related tactics
+## Related
 
 - [Door-in-the-Face](door-in-the-face.md)
 - [Boundary Testing](boundary-testing.md)

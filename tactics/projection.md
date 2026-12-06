@@ -3,39 +3,41 @@ title: "Projection"
 slug: projection
 category: reality-distortion
 number: 6
-summary: "Accusing someone of what you are doing shifts them into defense."
+summary: "Accusing the other person of exactly what you are doing."
 related: [gaslighting, playing-the-victim]
 ---
 
 # Projection
 
-> Accusing someone of what you are doing shifts them into defense.
+Accusing the other person of exactly what you are doing.
 
-**Category:** [Reality Distortion](../README.md#reality-distortion)
+Category: [Reality distortion](../README.md#reality-distortion)
 
-## How it works
+## What it is
 
-The manipulator attributes their own behavior or motives to the target ("you're the one lying"). The target is now busy defending themselves, and the original issue never gets examined.
+The manipulator attributes their own behavior or motives to someone else, so the target ends up defending themselves while the original question goes unanswered.
 
-## Example
+## What it looks like
 
-> A partner who is secretly texting someone else accuses you of being sneaky and untrustworthy when you ask about their phone.
+A partner who is hiding their phone accuses you of being secretive. A coworker who takes credit accuses you of playing politics.
 
-## Warning signs
+## In social engineering
 
-- Accusations are oddly specific and sound like confessions
-- The conversation flips so you are the one being questioned
-- You end up defending yourself against things you never did
-- The original concern never gets answered
+When an attacker is challenged to verify identity, a common move is to turn it around: "Why are you stalling? Do you understand what happens if this doesn't get done?" The target is now defending their diligence instead of checking the caller. A verification step is never an accusation, so say so at the start: "This is routine, I ask everybody."
 
-## How to respond
+## Signs
 
-- Return to your original question calmly, as many times as needed
-- Don't accept the accusation as the new topic; park it: "We can talk about that after this."
-- Look at behavior and evidence, not who sounds more indignant
-- Notice whether accusations match what they have been doing
+- The accusation sounds oddly like a confession
+- You came with a question and are now answering one
+- You find yourself defending things you never did
 
-## Related tactics
+## What to do
+
+- Return to the original question, as many times as it takes
+- Park the accusation: "We can talk about that after this."
+- Judge by behavior and evidence, not by who sounds more indignant
+
+## Related
 
 - [Gaslighting](gaslighting.md)
 - [Playing the Victim](playing-the-victim.md)

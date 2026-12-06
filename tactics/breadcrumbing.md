@@ -3,39 +3,42 @@ title: "Breadcrumbing"
 slug: breadcrumbing
 category: attachment-and-affection
 number: 9
-summary: "Just enough attention to keep someone interested without committing."
+summary: "Handing out just enough attention to keep someone hanging on, with no commitment."
 related: [intermittent-reinforcement, future-faking, playing-hard-to-get]
 ---
 
 # Breadcrumbing
 
-> Just enough attention to keep someone interested without committing.
+Handing out just enough attention to keep someone hanging on, with no commitment.
 
-**Category:** [Attachment and Affection](../README.md#attachment-and-affection)
+Category: [Attachment and affection](../README.md#attachment-and-affection)
 
-## How it works
+## What it is
 
-Sporadic texts, likes, and vague promises keep the target hopeful and available. The manipulator gets the benefits of attention with none of the cost or accountability.
+Occasional texts, likes, and vague promises keep the target hopeful and available. The breadcrumber gets attention without any cost or accountability.
 
-## Example
+## What it looks like
 
-> A message every couple of weeks ("We should catch up soon!") that never turns into an actual plan.
+A message every couple of weeks: "We should catch up soon!" It never turns into a plan. Contact picks up the moment you start pulling away.
 
-## Warning signs
+## In social engineering
 
-- Interest shows up in words or reactions but never in plans
-- Contact spikes whenever you start to pull away
-- You spend a lot of time interpreting small signals
-- The relationship stays in permanent limbo
+Long cons keep contact warm for weeks before anything bad arrives. Fake recruiter outreach is the standard example. Lazarus Group's "Operation Dream Job" campaign courted targets over extended conversations before delivering malware in a fake job assessment. Pig butchering follows the same slow pace. A long-running contact you never verified is still unverified, however friendly the history feels.
 
-## How to respond
+## Signs
 
-- Judge by actions and follow-through, not by messages
-- Ask directly for a plan or a clear answer
-- Set your own deadline for how long you'll wait
-- Let the silence after a clear ask be your answer
+- Interest shows up in words but never in plans
+- Contact spikes whenever you start to pull back
+- You spend real time decoding tiny signals
 
-## Related tactics
+## What to do
+
+- Judge by follow-through, not by messages
+- Ask for a concrete plan with a date
+- Decide how long you are willing to wait, and stick to it
+- Verify long-running online contacts before they ask for anything
+
+## Related
 
 - [Intermittent Reinforcement](intermittent-reinforcement.md)
 - [Future Faking](future-faking.md)

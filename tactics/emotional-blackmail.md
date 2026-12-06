@@ -3,39 +3,42 @@ title: "Emotional Blackmail"
 slug: emotional-blackmail
 category: emotional-pressure
 number: 11
-summary: "Making someone feel your happiness depends entirely on their next decision."
+summary: "Making someone feel your wellbeing depends on their next decision."
 related: [guilt-tripping, fear-manipulation]
 ---
 
 # Emotional Blackmail
 
-> Making someone feel your happiness depends entirely on their next decision.
+Making someone feel your wellbeing depends on their next decision.
 
-**Category:** [Emotional Pressure](../README.md#emotional-pressure)
+Category: [Emotional pressure](../README.md#emotional-pressure)
 
-## How it works
+## What it is
 
-Often described through the cycle of fear, obligation, and guilt (FOG). The manipulator threatens consequences to themselves, to the relationship, or to the target if they don't comply, framing it as a consequence of the target's choice.
+Susan Forward's work describes a cycle of fear, obligation, and guilt (FOG). The manipulator threatens consequences, to themselves, to the relationship, or to the target, and frames those consequences as the target's responsibility.
 
-## Example
+## What it looks like
 
-> "If you leave, I don't know what I'll do." / "If you really loved me, you would."
+"If you leave, I don't know what I'll do." "If you really loved me, you would."
 
-## Warning signs
+## In social engineering
 
-- Your decisions are framed as being responsible for someone else's wellbeing
+Sextortion is emotional blackmail at its sharpest: threats to share intimate images unless the victim pays or sends more. Distress-call scams (a relative "in jail", a voice-cloned child) do the same with fear for someone you love. If this is happening to you, don't pay and don't keep negotiating. Stop contact, keep the messages, and report it to the IC3 or your local equivalent. For minors, NCMEC's CyberTipline and the Take It Down tool can help get images removed.
+
+## Signs
+
+- Your choices are framed as responsible for someone's wellbeing
 - Threats are indirect ("I won't be able to cope")
-- Giving in brings relief, not agreement
-- The stakes are escalated whenever you hesitate
+- Giving in feels like relief, not agreement
 
-## How to respond
+## What to do
 
-- Separate what you owe from what you're pressured into
 - Pause: "I need time before I answer."
-- If self-harm is mentioned, take it seriously and involve appropriate help or emergency services rather than negotiating
-- Get an outside perspective
+- If self-harm is mentioned, take it seriously and bring in emergency or crisis services instead of negotiating
+- Get an outside opinion
+- For sextortion, stop paying, preserve evidence, and report
 
-## Related tactics
+## Related
 
 - [Guilt Tripping](guilt-tripping.md)
 - [Fear Manipulation](fear-manipulation.md)
