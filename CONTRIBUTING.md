@@ -25,3 +25,7 @@ Copy a file from `attacks/`. Keep the sections What it is, Example, Tactics it r
 - Give concrete examples. Real incidents and public reports beat hypotheticals, and a source link beats both.
 - Say so when a tactic doesn't map well to security, rather than forcing it.
 - Write the way you would explain it to a friend.
+
+## License
+
+Contributions are released under the same [CC BY-NC-SA 4.0](LICENSE) license as the rest of the guide. Only submit writing you have the right to share.
