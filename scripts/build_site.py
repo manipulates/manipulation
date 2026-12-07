@@ -32,6 +32,8 @@ LINKS = {
 
 def publish(source, target):
     text = source.read_text(encoding="utf-8")
+    # The pointer to the website only makes sense on GitHub.
+    text = re.sub(r"^You can also \[read the guide as a website\].*\n\n", "", text, flags=re.M)
     for old, new in LINKS.items():
         text = text.replace(old, new)
     path = CONTENT / target
