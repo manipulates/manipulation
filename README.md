@@ -4,6 +4,8 @@ A catalog of 30 manipulation tactics and 27 social engineering attack techniques
 
 The same levers work in both settings. A partner who love bombs and a scammer running a romance con follow the same script, so learning to spot one helps with the other.
 
+You can also [read the guide as a website](https://manipulates.github.io/manipulation-field-guide/), with search.
+
 ## Read this first
 
 Abuse is not okay. Nothing here is a guide to controlling or deceiving people. The material is for education to help people recognize manipulation and get out of it, and to help security teams see how attackers exploit people.
