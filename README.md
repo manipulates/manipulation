@@ -132,3 +132,9 @@ Many of these overlap with normal social behavior. People flatter, hurry, and ci
 ## Status
 
 Work in progress. The entries come from general knowledge of the psychology and security literature and have no citations yet. Corrections and sources are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+
+## License
+
+This guide by [manipulates](https://github.com/manipulates) is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You're free to share and adapt it for noncommercial purposes if you credit the source, say what you changed, and release your version under the same license. The full text is in [LICENSE](LICENSE).
+
+Want to use it commercially? Open an issue and ask.
