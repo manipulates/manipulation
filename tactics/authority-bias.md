@@ -42,3 +42,7 @@ Business email compromise (CEO fraud) is the headline case and consistently rank
 
 - [Social Proof](social-proof.md)
 - [Information Overload](information-overload.md)
+
+## Sources
+
+- [FBI IC3 2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)

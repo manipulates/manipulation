@@ -16,7 +16,7 @@ The bait can be a USB drive labeled "Payroll", a free download, a gift card, or 
 
 ## Example
 
-The FBI warned in 2022 that FIN7 mailed packages to businesses containing malicious USB drives, posing as gift cards from Best Buy and as Amazon items.
+The FBI warned in January 2022 that FIN7 had been mailing malicious USB drives to businesses in packages posing as Amazon gifts or as COVID-19 guidance from the US Department of Health and Human Services. An earlier FIN7 campaign, in 2020, posed as Best Buy gift cards.
 
 ## Tactics it relies on
 
@@ -39,3 +39,7 @@ The FBI warned in 2022 that FIN7 mailed packages to businesses containing malici
 ## Reference
 
 ATT&CK T1091, T1204
+
+## Sources
+
+- [BleepingComputer on the FBI's FIN7 USB warning](https://www.bleepingcomputer.com/news/security/fbi-hackers-target-us-defense-firms-with-malicious-usb-packages/)

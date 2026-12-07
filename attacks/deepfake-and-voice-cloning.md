@@ -42,3 +42,7 @@ In early 2024 a finance employee at the engineering firm Arup reportedly transfe
 ## Reference
 
 ATT&CK T1656
+
+## Sources
+
+- [South China Morning Post on the Arup fraud](https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe)

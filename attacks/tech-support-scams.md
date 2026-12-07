@@ -39,4 +39,9 @@ A caller says they are from Microsoft and that your PC is sending errors. They g
 
 ## Reference
 
-ATT&CK T1219 (remote access software)
+ATT&CK T1219 (Remote Access Tools)
+
+## Sources
+
+- [FTC on tech support scams](https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams)
+- [FBI on elder fraud](https://www.fbi.gov/news/stories/elder-fraud-in-focus)

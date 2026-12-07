@@ -131,7 +131,7 @@ Many of these overlap with normal social behavior. People flatter, hurry, and ci
 
 ## Status
 
-Work in progress. The entries come from general knowledge of the psychology and security literature and have no citations yet. Corrections and sources are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+Work in progress. Pages with real incidents, statistics, or named research link to sources, last checked in December 2026. The general descriptions and advice are not cited. Corrections and sources are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## License
 

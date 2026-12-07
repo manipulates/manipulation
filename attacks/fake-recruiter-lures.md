@@ -16,7 +16,7 @@ Attackers pose as recruiters from well-known companies, flatter the target's car
 
 ## Example
 
-Lazarus Group's "Operation Dream Job" targeted employees in aerospace, defense, and crypto with fake offers and malicious documents.
+Lazarus Group's "Operation Dream Job" targeted people in defense, aerospace, government, and other sectors with fake job offers, malicious documents, and links.
 
 ## Tactics it relies on
 
@@ -42,3 +42,7 @@ Lazarus Group's "Operation Dream Job" targeted employees in aerospace, defense, 
 ## Reference
 
 ATT&CK T1566.003 (via service)
+
+## Sources
+
+- [MITRE ATT&CK C0022, Operation Dream Job](https://attack.mitre.org/campaigns/C0022/)

@@ -39,4 +39,8 @@ In 2022, attackers sent Twilio employees text messages that looked like IT notic
 
 ## Reference
 
-ATT&CK T1566.003 (via service)
+ATT&CK T1660 (Mobile, Phishing)
+
+## Sources
+
+- [Twilio's incident report](https://www.twilio.com/blog/august-2022-social-engineering-attack)

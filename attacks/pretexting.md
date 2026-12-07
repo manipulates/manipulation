@@ -43,3 +43,7 @@ In the 2006 Hewlett-Packard board investigation, investigators posed as board me
 ## Reference
 
 ATT&CK T1598, T1656
+
+## Sources
+
+- [US House hearing on the HP pretexting case](https://www.govinfo.gov/content/pkg/CHRG-109hhrg31472/html/CHRG-109hhrg31472.htm)

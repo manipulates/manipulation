@@ -23,7 +23,7 @@ A message every couple of weeks says "We should catch up soon!" It never turns i
 
 ## In social engineering
 
-Long cons keep contact warm for weeks before anything bad arrives. Fake recruiter outreach is the standard example. Lazarus Group's "Operation Dream Job" campaign courted targets over extended conversations before delivering malware in a fake job assessment. Pig butchering follows the same slow pace. A long-running contact you never verified is still unverified, however friendly the history feels.
+Long cons keep contact warm for weeks before anything bad arrives. Fake recruiter outreach is the standard example. Lazarus Group's "Operation Dream Job" campaign used LinkedIn messages about fictitious jobs to get targets to open malicious documents and links. Pig butchering follows the same slow pace. A long-running contact you never verified is still unverified, however friendly the history feels.
 
 ## Signs
 
@@ -43,3 +43,7 @@ Long cons keep contact warm for weeks before anything bad arrives. Fake recruite
 - [Intermittent Reinforcement](intermittent-reinforcement.md)
 - [Future Faking](future-faking.md)
 - [Playing Hard to Get](playing-hard-to-get.md)
+
+## Sources
+
+- [MITRE ATT&CK C0022, Operation Dream Job](https://attack.mitre.org/campaigns/C0022/)

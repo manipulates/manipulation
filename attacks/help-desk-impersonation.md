@@ -43,3 +43,8 @@ The 2023 MGM Resorts intrusion was widely reported to have begun with a call to 
 ## Reference
 
 ATT&CK T1656, T1078
+
+## Sources
+
+- [TechCrunch on the MGM intrusion](https://techcrunch.com/2023/09/14/mgm-cyberattack-outage-scattered-spider)
+- [CISA advisory AA23-320A on Scattered Spider](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a)

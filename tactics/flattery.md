@@ -43,3 +43,7 @@ Spear phishing lures flatter constantly, with an invitation to speak at a confer
 - [Love Bombing](love-bombing.md)
 - [Mirroring](mirroring.md)
 - [Negging](negging.md)
+
+## Sources
+
+- [MITRE ATT&CK C0022, Operation Dream Job](https://attack.mitre.org/campaigns/C0022/)

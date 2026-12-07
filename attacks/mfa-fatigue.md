@@ -40,3 +40,7 @@ In 2022, an Uber contractor's account was reportedly compromised this way, with 
 ## Reference
 
 ATT&CK T1621
+
+## Sources
+
+- [Dark Reading on the Uber breach](https://www.darkreading.com/cyberattacks-data-breaches/uber-breach-external-contractor-mfa-bombing-attack)

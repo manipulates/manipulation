@@ -16,7 +16,7 @@ Where phishing is a net, spearphishing is a harpoon. The attacker uses recon to 
 
 ## Example
 
-In 2011 attackers sent a small group of RSA employees an email titled "2011 Recruitment plan" with an Excel attachment that exploited a vulnerability. It led to the compromise of RSA's SecurID data.
+In 2011 attackers sent emails titled "2011 Recruitment Plan" to two small groups of RSA employees. The attached spreadsheet exploited a zero-day flaw, and the intruders went on to take information related to RSA's SecurID product.
 
 ## Tactics it relies on
 
@@ -42,3 +42,7 @@ In 2011 attackers sent a small group of RSA employees an email titled "2011 Recr
 ## Reference
 
 ATT&CK T1566.001, T1566.002
+
+## Sources
+
+- [Dark Reading on the RSA attack](https://www.darkreading.com/attacks-breaches/rsa-secureid-attack-began-with-excel-file-rigged-with-flash-zero-day)

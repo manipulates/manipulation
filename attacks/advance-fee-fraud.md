@@ -38,3 +38,7 @@ A "lawyer" says you are the beneficiary of an unclaimed inheritance and need to 
 - Search the offer plus the word "scam"
 - Talk to someone before sending money
 - Report to your national fraud agency
+
+## Sources
+
+- [FinCEN release on 4-1-9 fraud](https://www.fincen.gov/news/news-releases/warning-new-twist-nigerian-fraud-scheme)

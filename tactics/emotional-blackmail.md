@@ -42,3 +42,8 @@ Sextortion is emotional blackmail at its sharpest. The attacker threatens to sha
 
 - [Guilt Tripping](guilt-tripping.md)
 - [Fear Manipulation](fear-manipulation.md)
+
+## Sources
+
+- [Susan Forward and Donna Frazier, Emotional Blackmail](https://publishersweekly.com/9780060187576)
+- [NCMEC Take It Down](https://takeitdown.ncmec.org/)

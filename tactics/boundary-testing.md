@@ -42,3 +42,7 @@ This is reconnaissance by elicitation. Early requests look harmless, such as whi
 
 - [Foot-in-the-Door](foot-in-the-door.md)
 - [Intimidation](intimidation.md)
+
+## Sources
+
+- [MITRE ATT&CK T1598](https://attack.mitre.org/techniques/T1598/)

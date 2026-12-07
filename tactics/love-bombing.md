@@ -44,3 +44,7 @@ Romance scams and "pig butchering" investment fraud run on this. A stranger make
 - [Devaluation](devaluation.md)
 - [Intermittent Reinforcement](intermittent-reinforcement.md)
 - [Future Faking](future-faking.md)
+
+## Sources
+
+- [FBI IC3 2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)

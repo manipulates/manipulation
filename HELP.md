@@ -38,4 +38,4 @@ If you paid a scammer, contact your bank or card issuer right away. Fast reports
 
 If you think you were targeted by a social engineering attack, report it to your security team immediately, even if you already clicked or complied. Fast reporting limits damage. A good team will treat it as useful information and not as a reason to blame you.
 
-Contact details change over time. If a number or link is out of date, `findahelpline.com` or a web search for your country's national helpline should get you to a current one.
+Contact details were last checked in December 2026 and change over time. If a number or link is out of date, `findahelpline.com` or a web search for your country's national helpline should get you to a current one.

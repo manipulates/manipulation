@@ -15,7 +15,7 @@ Filed under [Reality distortion](../README.md#reality-distortion)
 
 ## What it is
 
-Gaslighting is repeated denial, contradiction, or rewriting of events so the target starts doubting what they saw, heard, or remember. One disputed memory is just a disagreement. It becomes gaslighting when it happens again and again, always runs in the same direction, and ends with the target apologizing. The term comes from the 1938 play Gas Light.
+Gaslighting is repeated denial, contradiction, or rewriting of events so the target starts doubting what they saw, heard, or remember. One disputed memory is just a disagreement. It becomes gaslighting when it happens again and again, always runs in the same direction, and ends with the target apologizing. The term comes from Patrick Hamilton's 1938 play Gas Light and the film versions that followed.
 
 ## What it looks like
 
@@ -43,3 +43,7 @@ Attackers use a mild version to skip verification, such as "Security signed off 
 - [Selective Memory](selective-memory.md)
 - [Projection](projection.md)
 - [Information Overload](information-overload.md)
+
+## Sources
+
+- [Britannica on gaslighting](https://www.britannica.com/story/what-is-gaslighting)

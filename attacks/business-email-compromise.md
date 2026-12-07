@@ -42,3 +42,7 @@ A real vendor's mailbox is compromised. The attacker replies to an actual invoic
 ## Reference
 
 ATT&CK T1566, T1656
+
+## Sources
+
+- [FBI IC3 2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)

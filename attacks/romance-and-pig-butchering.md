@@ -39,3 +39,8 @@ A friendly stranger who "texted the wrong number" turns into a daily confidant a
 - Do a reverse image search of profile photos
 - Insist on live video and notice avoidance
 - Report to IC3 and your bank quickly
+
+## Sources
+
+- [FBI IC3 2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)
+- [UN News on trafficking into scam compounds](https://news.un.org/en/story/2026/02/1167012)

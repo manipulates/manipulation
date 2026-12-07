@@ -42,3 +42,8 @@ The most reliable ingredient in phishing. "Verify within 24 hours or your accoun
 
 - [Scarcity](scarcity.md)
 - [Fear Manipulation](fear-manipulation.md)
+
+## Sources
+
+- [Dark Reading on the Uber breach](https://www.darkreading.com/cyberattacks-data-breaches/uber-breach-external-contractor-mfa-bombing-attack)
+- [MITRE ATT&CK T1621](https://attack.mitre.org/techniques/T1621/)

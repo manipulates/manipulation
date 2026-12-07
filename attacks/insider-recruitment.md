@@ -16,7 +16,7 @@ Instead of tricking someone, attackers offer money, or exploit grievances, debt,
 
 ## Example
 
-In 2020, a man was charged with offering a Tesla employee $1 million to install malware at a Nevada facility. The employee reported it to the company and the FBI.
+In 2020, a man was charged with offering a Tesla employee $1 million to install malware at a Nevada facility. The employee told the company, which brought in the FBI, and the man later pleaded guilty.
 
 ## Tactics it relies on
 
@@ -41,3 +41,8 @@ In 2020, a man was charged with offering a Tesla employee $1 million to install 
 ## Reference
 
 ATT&CK T1078
+
+## Sources
+
+- [SecurityWeek on the Tesla case](https://www.securityweek.com/russian-indicted-attempting-recruit-tesla-employee-install-malware/)
+- [Fortune on the guilty plea](https://fortune.com/2021/03/19/russian-pleads-guilty-ransomware-plot-against-tesla/)

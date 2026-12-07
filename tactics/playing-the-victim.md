@@ -23,7 +23,7 @@ Psychologist Jennifer Freyd called one version of this DARVO, short for Deny, At
 
 ## In social engineering
 
-Attackers pose as the person in need. A stranded traveler who lost their phone, a locked-out employee who will lose a client, a crying baby in the background of a call (a trick well known in social engineering competitions). The aim is to flip the target from gatekeeper to rescuer. Sympathy is welcome. It just isn't verification.
+Attackers pose as the person in need. A stranded traveler who lost their phone, a locked-out employee who will lose a client, a recording of a crying child in the background of a call. The aim is to flip the target from gatekeeper to rescuer. Sympathy is welcome. It just isn't verification.
 
 ## Signs
 
@@ -42,3 +42,8 @@ Attackers pose as the person in need. A stranded traveler who lost their phone, 
 
 - [Projection](projection.md)
 - [Guilt Tripping](guilt-tripping.md)
+
+## Sources
+
+- [Jennifer Freyd, What is DARVO?](https://dynamic.uoregon.edu/jjf/defineDARVO.html)
+- [heise on vishing techniques (German publisher)](https://heise.de/-10625743)

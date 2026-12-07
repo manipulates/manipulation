@@ -39,3 +39,7 @@ A browser page claims your computer is infected and shows a support number. You 
 ## Reference
 
 ATT&CK T1566
+
+## Sources
+
+- [FTC on tech support scams](https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams)

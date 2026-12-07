@@ -40,3 +40,7 @@ A fake "your subscription has renewed for $499" invoice. The victim calls the nu
 ## Reference
 
 ATT&CK T1566
+
+## Sources
+
+- [HHS analyst note on BazarCall](https://www.hhs.gov/sites/default/files/baza-r-call-campaigns-analyst-note.pdf)
